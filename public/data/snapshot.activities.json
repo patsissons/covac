@@ -267,9 +267,9 @@
     "ageMin": 2,
     "ageMax": 6,
     "ageText": "Age at least 2y 11m but less than 6y 11m",
-    "openings": "18 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 17,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-15",
     "prices": [
@@ -301,9 +301,8 @@
     "ageMin": 2,
     "ageMax": 6,
     "ageText": "Age at least 2y 8m but less than 6y 11m",
-    "openings": "15 openings remaining",
-    "availability": "open",
-    "spaces": 15,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-01",
     "lastDate": "2026-11-29",
     "prices": [
@@ -1409,9 +1408,9 @@
     "ageMin": 13,
     "ageMax": 99,
     "ageText": "Age at least 13 yrs but less than 99 yrs",
-    "openings": "29 openings remaining",
+    "openings": "28 openings remaining",
     "availability": "open",
-    "spaces": 29,
+    "spaces": 28,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-19",
     "prices": [
@@ -1785,9 +1784,8 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3y 9m but less than 5y 11m",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-11-29",
     "prices": [
@@ -1819,9 +1817,8 @@
     "ageMin": 5,
     "ageMax": 7,
     "ageText": "Age at least 5y 9m but less than 7y 11m",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-11-29",
     "prices": [
@@ -1853,9 +1850,8 @@
     "ageMin": 7,
     "ageMax": 10,
     "ageText": "Age at least 7y 9m but less than 10y 11m",
-    "openings": "8 openings remaining",
-    "availability": "open",
-    "spaces": 8,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-11-29",
     "prices": [
@@ -4928,9 +4924,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2026-09-19",
     "lastDate": "2026-12-19",
     "prices": [
@@ -5264,9 +5260,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "9 openings remaining",
-    "availability": "open",
-    "spaces": 9,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29",
     "prices": [
@@ -5868,9 +5863,9 @@
     "ageMin": 13,
     "ageMax": 18,
     "ageText": "Age at least 13 yrs but less than 18y 11m",
-    "openings": "37 openings remaining",
+    "openings": "36 openings remaining",
     "availability": "open",
-    "spaces": 37,
+    "spaces": 36,
     "firstDate": "2026-12-18",
     "lastDate": "2026-12-18"
   },
@@ -6168,9 +6163,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 2,
     "firstDate": "2026-11-09",
     "lastDate": "2026-12-14",
     "prices": [
@@ -9450,9 +9445,8 @@
     "ageMin": 7,
     "ageMax": 10,
     "ageText": "Age at least 7 yrs but less than 10y 11m 3w",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-01",
     "lastDate": "2026-11-29",
     "prices": [
@@ -10054,9 +10048,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "22 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 2,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -10342,9 +10336,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "22 openings remaining",
-    "availability": "open",
-    "spaces": 22,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03",
     "prices": [
@@ -10568,9 +10562,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 5,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01",
     "prices": [
@@ -10796,9 +10790,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 1,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -10892,9 +10886,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29",
     "prices": [
@@ -13621,9 +13614,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 4,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03",
     "prices": [
@@ -13717,9 +13710,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "22 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 22,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -15185,9 +15178,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "6 openings remaining",
-    "availability": "open",
-    "spaces": 6,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -15503,9 +15495,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -15603,9 +15594,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -15669,9 +15659,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -15735,9 +15724,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -15801,9 +15789,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -15867,9 +15854,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -16105,9 +16091,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-11-29",
     "prices": [
@@ -17027,9 +17012,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 1,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30",
     "prices": [
@@ -18511,9 +18496,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 3w",
-    "openings": "4 openings remaining",
-    "availability": "open",
-    "spaces": 4,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-21",
     "lastDate": "2026-12-24",
     "prices": [
@@ -18821,9 +18806,9 @@
     "ageMin": 2,
     "ageMax": 4,
     "ageText": "Age at least 2 yrs but less than 4y 11m 4w",
-    "openings": "22 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 21,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-19",
     "prices": [
@@ -19297,9 +19282,9 @@
     "ageMin": 4,
     "ageMax": 7,
     "ageText": "Age at least 4 yrs but less than 7y 11m",
-    "openings": "3 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 2,
     "firstDate": "2026-11-07",
     "lastDate": "2026-12-12",
     "prices": [
@@ -19501,9 +19486,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "1 opening remaining",
+    "availability": "open",
+    "spaces": 1,
     "firstDate": "2026-11-06",
     "lastDate": "2026-12-18",
     "prices": [
@@ -20175,9 +20160,9 @@
     "ageMin": 5,
     "ageMax": 10,
     "ageText": "Age at least 5 yrs but less than 10y 11m 4w",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2026-12-28",
     "lastDate": "2026-12-31",
     "prices": [
@@ -20360,9 +20345,9 @@
     "ageMin": 50,
     "ageMax": 0,
     "ageText": "50 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03"
   },
@@ -21333,9 +21318,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2026-11-22",
     "lastDate": "2026-12-13"
   },
@@ -22260,9 +22245,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "11 openings remaining",
-    "availability": "open",
-    "spaces": 11,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-01",
     "lastDate": "2026-11-29",
     "prices": [
@@ -25425,138 +25409,6 @@
     ]
   },
   {
-    "id": 626668,
-    "title": "Dutch Kickboxing",
-    "calendarId": 56,
-    "centerId": 57,
-    "facilityIds": [
-      492
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/dutch-kickboxing/626668",
-    "description": "<p>Our Kids Dutch Kickboxing program is an engaging, high-energy class designed to help young athletes ages 9-12 build confidence, develop assertiveness, and learn practical martial arts skills. Students improve their fitness and discipline while having fun! </p><p>This is a light to non-contact class that emphasizes technique, sportsmanship, and teamwork. It’s designed to help kids enhance coordination and develop foundational defensive skills through play in a safe, supportive environment. No previous experience is needed to get started! Students will need to bring their own boxing gloves after two weeks.</p><br />",
-    "instructors": [
-      "Michael Ekkers"
-    ],
-    "priceText": "$130.00",
-    "free": false,
-    "ageMin": 9,
-    "ageMax": 12,
-    "ageText": "Age at least 9 yrs but less than 12y 11m",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-25",
-    "lastDate": "2026-11-27",
-    "prices": [
-      {
-        "price": "$130.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access Taxable – CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 626669,
-    "title": "Dutch Kickboxing",
-    "calendarId": 56,
-    "centerId": 57,
-    "facilityIds": [
-      492
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/dutch-kickboxing/626669",
-    "description": "<p>Our Kids Dutch Kickboxing program is an engaging, high-energy class designed to help young athletes ages 9-12 build confidence, develop assertiveness, and learn practical martial arts skills. Students improve their fitness and discipline while having fun! </p><p>This is a light to non-contact class that emphasizes technique, sportsmanship, and teamwork. It’s designed to help kids enhance coordination and develop foundational defensive skills through play in a safe, supportive environment. No previous experience is needed to get started! Students will need to bring their own boxing gloves after two weeks.</p><br />",
-    "instructors": [
-      "Michael Ekkers"
-    ],
-    "priceText": "$130.00",
-    "free": false,
-    "ageMin": 9,
-    "ageMax": 12,
-    "ageText": "Age at least 9 yrs but less than 12y 11m",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-22",
-    "lastDate": "2026-11-24",
-    "prices": [
-      {
-        "price": "$130.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access Taxable – CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 626670,
-    "title": "Dutch Kickboxing - Adult",
-    "calendarId": 56,
-    "centerId": 57,
-    "facilityIds": [
-      492
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/dutch-kickboxing---adult/626670",
-    "description": "<p>Learn Dutch Kickboxing, the premier martial art from the Netherlands. Also known as Dutch Muay Thai, this striking art blends the best aspects of Boxing, Muay Thai and Kyokushin Karate. This is a technical, non-competition-focused class that includes shadowboxing, pad work and controlled sparring. Dutch Kickboxing is physically challenging and perfect for adults who want to get fitter while learning defensive skills in a fun and supportive environment. No previous experience needed to get started! Students will need their own boxing gloves after two weeks.</p>",
-    "instructors": [
-      "Michael Ekkers"
-    ],
-    "priceText": "$160.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-25",
-    "lastDate": "2026-11-27",
-    "prices": [
-      {
-        "price": "$160.00",
-        "description": "Activity Fee: for having minimum of 1 registrations in any activity in 2026 Community Centre - Fall: 2026 Fall Champlain"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access Taxable – CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 626671,
-    "title": "Dutch Kickboxing - Adult",
-    "calendarId": 56,
-    "centerId": 57,
-    "facilityIds": [
-      492
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/dutch-kickboxing---adult/626671",
-    "description": "<p>Learn Dutch Kickboxing, the premier martial art from the Netherlands. Also known as Dutch Muay Thai, this striking art blends the best aspects of Boxing, Muay Thai and Kyokushin Karate. This is a technical, non-competition-focused class that includes shadowboxing, pad work and controlled sparring. Dutch Kickboxing is physically challenging and perfect for adults who want to get fitter while learning defensive skills in a fun and supportive environment. No previous experience needed to get started! Students will need their own boxing gloves after two weeks.</p>",
-    "instructors": [
-      "Michael Ekkers"
-    ],
-    "priceText": "$160.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-22",
-    "lastDate": "2026-11-24",
-    "prices": [
-      {
-        "price": "$160.00",
-        "description": "Activity Fee: for having minimum of 1 registrations in any activity in 2026 Community Centre - Fall: 2026 Fall Champlain"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access Taxable – CCA: for Customer"
-      }
-    ]
-  },
-  {
     "id": 626717,
     "title": "Golden Beats",
     "calendarId": 47,
@@ -26008,9 +25860,8 @@
     "ageMin": 15,
     "ageMax": 35,
     "ageText": "Age at least 15 yrs but less than 35 yrs",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-11-29"
   },
@@ -27796,9 +27647,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "28 openings remaining",
-    "availability": "open",
-    "spaces": 28,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02"
   },
@@ -27862,9 +27713,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -27984,9 +27834,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -28072,9 +27921,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 7,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30"
   },
@@ -32805,9 +32654,8 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "27 openings remaining",
-    "availability": "open",
-    "spaces": 27,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29",
     "prices": [
@@ -33177,9 +33025,9 @@
     "ageMin": 11,
     "ageMax": 13,
     "ageText": "Age at least 11 yrs but less than 13y 11m",
-    "openings": "6 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 5,
     "firstDate": "2026-09-16",
     "lastDate": "2026-12-16",
     "prices": [
@@ -33316,9 +33164,8 @@
     "ageMin": 6,
     "ageMax": 9,
     "ageText": "Age at least 6 yrs but less than 9y 11m 3w",
-    "openings": "6 openings remaining",
-    "availability": "open",
-    "spaces": 6,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-10-11",
     "lastDate": "2026-11-29",
     "prices": [
@@ -33350,9 +33197,8 @@
     "ageMin": 4,
     "ageMax": 7,
     "ageText": "Age at least 4y 11m but less than 7y 11m",
-    "openings": "16 openings remaining",
-    "availability": "open",
-    "spaces": 16,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-01",
     "lastDate": "2026-11-29",
     "prices": [
@@ -33486,9 +33332,8 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29",
     "prices": [
@@ -34253,9 +34098,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-11-04",
     "lastDate": "2026-12-16",
     "prices": [
@@ -35033,9 +34878,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 10,
     "firstDate": "2026-11-02",
     "lastDate": "2026-12-21",
     "prices": [
@@ -37186,9 +37031,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2026-12-21",
     "lastDate": "2026-12-23",
     "prices": [
@@ -37785,39 +37630,6 @@
     "lastDate": "2026-12-16"
   },
   {
-    "id": 629634,
-    "title": "Axe Capoeira Kids - November",
-    "calendarId": 56,
-    "centerId": 41,
-    "facilityIds": [
-      609
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/axe-capoeira-kids---november/629634",
-    "description": "These are ongoing classes where anyone can join, no previous experience necessary. It covers all aspects of Capoeira; martial-arts, dance, acrobatics, music, culture, language, and more. It focuses on developing the student's coordination, balance, strength, rhythm, and flexibility. Drop in $20 as space allows. <br>",
-    "instructors": [
-      "Amanda Torres"
-    ],
-    "priceText": "$50.00",
-    "free": false,
-    "ageMin": 6,
-    "ageMax": 13,
-    "ageText": "Age at least 6 yrs but less than 13y 11m",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-03",
-    "lastDate": "2026-11-27",
-    "prices": [
-      {
-        "price": "$50.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
     "id": 629635,
     "title": "Axe Capoeira Kids - December",
     "calendarId": 56,
@@ -37843,39 +37655,6 @@
     "prices": [
       {
         "price": "$75.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 629640,
-    "title": "Axe Capoeira - November",
-    "calendarId": 56,
-    "centerId": 41,
-    "facilityIds": [
-      609
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/axe-capoeira---november/629640",
-    "description": "These are ongoing classes where anyone can join, no previous experience necessary. It covers all aspects of Capoeira; martial-arts, dance, acrobatics, music, culture, language, and more. It focuses on developing the student's coordination, balance, strength, rhythm, and flexibility. Drop in $20.00 as space allows. <br>",
-    "instructors": [
-      "Amanda Torres"
-    ],
-    "priceText": "$50.00",
-    "free": false,
-    "ageMin": 14,
-    "ageMax": 0,
-    "ageText": "14 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-03",
-    "lastDate": "2026-11-27",
-    "prices": [
-      {
-        "price": "$50.00",
         "description": "Standard charge"
       },
       {
@@ -38444,9 +38223,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 8,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01"
   },
@@ -38510,9 +38289,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 21,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03"
   },
@@ -38674,9 +38453,9 @@
     "ageMin": 0,
     "ageMax": 5,
     "ageText": "Age less than 5y 11m",
-    "openings": "30 openings remaining",
+    "openings": "28 openings remaining",
     "availability": "open",
-    "spaces": 30,
+    "spaces": 28,
     "firstDate": "2026-09-09",
     "lastDate": "2026-12-16"
   },
@@ -38866,9 +38645,9 @@
     "ageMin": 1,
     "ageMax": 3,
     "ageText": "Age at least 1y 10m 22w but less than 3y 11m",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-15",
     "prices": [
@@ -38968,9 +38747,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m",
-    "openings": "6 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 3,
     "firstDate": "2026-11-30",
     "lastDate": "2026-12-18",
     "prices": [
@@ -39002,9 +38781,9 @@
     "ageMin": 7,
     "ageMax": 9,
     "ageText": "Age at least 7 yrs but less than 9y 11m",
-    "openings": "21 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 21,
+    "spaces": 19,
     "firstDate": "2026-11-30",
     "lastDate": "2026-12-18",
     "prices": [
@@ -39036,9 +38815,9 @@
     "ageMin": 10,
     "ageMax": 18,
     "ageText": "Age at least 10 yrs but less than 18y 11m",
-    "openings": "22 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 21,
     "firstDate": "2026-11-30",
     "lastDate": "2026-12-18",
     "prices": [
@@ -39070,9 +38849,9 @@
     "ageMin": 10,
     "ageMax": 18,
     "ageText": "Age at least 10 yrs but less than 18y 11m",
-    "openings": "28 openings remaining",
+    "openings": "27 openings remaining",
     "availability": "open",
-    "spaces": 28,
+    "spaces": 27,
     "firstDate": "2026-11-30",
     "lastDate": "2026-12-18",
     "prices": [
@@ -39563,9 +39342,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2026-11-04",
     "lastDate": "2026-12-16",
     "prices": [
@@ -43472,9 +43251,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m",
-    "openings": "7 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 6,
     "firstDate": "2026-12-29",
     "lastDate": "2026-12-31",
     "prices": [
@@ -44737,9 +44516,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-01",
     "lastDate": "2026-11-29",
     "prices": [
@@ -46435,9 +46213,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2026-09-08",
     "lastDate": "2026-12-15",
     "prices": [
@@ -47482,9 +47260,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-21",
     "lastDate": "2026-12-24"
   },
@@ -47533,9 +47311,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-21",
     "lastDate": "2026-12-24",
     "prices": [
@@ -47680,9 +47458,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-11-29",
     "prices": [
@@ -47718,9 +47495,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-11-29",
     "prices": [
@@ -49147,154 +48923,6 @@
     ]
   },
   {
-    "id": 632279,
-    "title": "Zumba",
-    "calendarId": 56,
-    "centerId": 46,
-    "facilityIds": [
-      525
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/zumba/632279",
-    "description": "Participants are encouraged to work at their own pace. Zumba is a fusion of Latin and International music--dance themes creating a dynamic, effective fitness system! It features aerobic/fitness interval training with a combination of fast and slow rhythms that tone and sculpt the body. The easy-to-follow steps are designed for any fitness level. $7.00+tax/Adult or $4.50+tax/Senior for drop-in, if space.",
-    "instructors": [
-      "Roslyn Bauyon"
-    ],
-    "priceText": "from $15.20",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-02",
-    "lastDate": "2026-11-23",
-    "prices": [
-      {
-        "price": "$24.00",
-        "description": "Activity Fee - Adult for up to 54 years old"
-      },
-      {
-        "price": "$15.20",
-        "description": "Activity Fee - Senior for 55 or more years old"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 632280,
-    "title": "Zumba Toning",
-    "calendarId": 56,
-    "centerId": 46,
-    "facilityIds": [
-      533
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/zumba-toning/632280",
-    "description": "Participants are encouraged to work at their own pace. The challenge of adding resistance by using Zumba® Toning Sticks (or light weights), helps you focus on specific muscle groups, so you (and your muscles) stay engaged! ... Lightweight maraca-like Toning Sticks enhance sense of rhythm and coordination, while toning target zones, including arms, core and lower body. $7.00+tax/Adult or $4.50+tax/Senior for drop-in, if space.",
-    "instructors": [
-      "Roslyn Bauyon"
-    ],
-    "priceText": "from $15.20",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-02",
-    "lastDate": "2026-11-23",
-    "prices": [
-      {
-        "price": "$24.00",
-        "description": "Activity Fee - Adult for up to 54 years old"
-      },
-      {
-        "price": "$15.20",
-        "description": "Activity Fee - Senior for 55 or more years old"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 632281,
-    "title": "Zumba",
-    "calendarId": 56,
-    "centerId": 46,
-    "facilityIds": [
-      525
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/zumba/632281",
-    "description": "Participants are encouraged to work at their own pace. Zumba is a fusion of Latin and International music--dance themes creating a dynamic, effective fitness system! It features aerobic/fitness interval training with a combination of fast and slow rhythms that tone and sculpt the body. The easy-to-follow steps are designed for any fitness level. $7.00+tax/Adult or $4.50+tax/Senior for drop-in, if space.",
-    "instructors": [
-      "Roslyn Bauyon"
-    ],
-    "priceText": "from $11.40",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-04",
-    "lastDate": "2026-11-25",
-    "prices": [
-      {
-        "price": "$18.00",
-        "description": "Activity Fee - Adult for up to 54 years old"
-      },
-      {
-        "price": "$11.40",
-        "description": "Activity Fee - Senior for 55 or more years old"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 632283,
-    "title": "Zumba",
-    "calendarId": 56,
-    "centerId": 46,
-    "facilityIds": [
-      525
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/zumba/632283",
-    "description": "Participants are encouraged to work at their own pace. Zumba is a fusion of Latin and International music--dance themes creating a dynamic, effective fitness system! It features aerobic/fitness interval training with a combination of fast and slow rhythms that tone and sculpt the body. The easy-to-follow steps are designed for any fitness level. $7.00+tax/Adult or $4.50+tax/Senior for drop-in, if space.",
-    "instructors": [
-      "Roslyn Bauyon"
-    ],
-    "priceText": "from $11.40",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-04",
-    "lastDate": "2026-11-25",
-    "prices": [
-      {
-        "price": "$18.00",
-        "description": "Activity Fee - Adult for up to 54 years old"
-      },
-      {
-        "price": "$11.40",
-        "description": "Activity Fee - Senior for 55 or more years old"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
     "id": 632291,
     "title": "Zumba",
     "calendarId": 56,
@@ -49312,9 +48940,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "40 openings remaining",
+    "openings": "38 openings remaining",
     "availability": "open",
-    "spaces": 40,
+    "spaces": 38,
     "firstDate": "2026-11-30",
     "lastDate": "2026-12-14",
     "prices": [
@@ -49426,9 +49054,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "39 openings remaining",
+    "openings": "37 openings remaining",
     "availability": "open",
-    "spaces": 39,
+    "spaces": 37,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-16",
     "prices": [
@@ -49689,80 +49317,6 @@
     ]
   },
   {
-    "id": 632397,
-    "title": "Hi-Lo Aerobics",
-    "calendarId": 56,
-    "centerId": 46,
-    "facilityIds": [
-      525
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/hi-lo-aerobics/632397",
-    "description": "Participants are encouraged to work at their own pace. Hi-Lo is an all level class including warm-up, 35 minute cardio, 15 minute abdominal floor work, and stretch and relaxation. $6.00+tax/Adult or $3.75+tax/Senior for drop-in, if space.",
-    "instructors": [
-      "Sharon Chan"
-    ],
-    "priceText": "from $13.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-03",
-    "lastDate": "2026-11-24",
-    "prices": [
-      {
-        "price": "$20.00",
-        "description": "Activity Fee - Adult for up to 54 years old"
-      },
-      {
-        "price": "$13.00",
-        "description": "Activity Fee - Senior for 55 or more years old"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 632399,
-    "title": "Hi-Lo Aerobics",
-    "calendarId": 56,
-    "centerId": 46,
-    "facilityIds": [
-      525
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/hi-lo-aerobics/632399",
-    "description": "Participants are encouraged to work at their own pace. Hi-Lo is an all level class including warm-up, 35 minute cardio, 15 minute abdominal floor work, and stretch and relaxation. $6.00+tax/Adult or $3.75+tax/Senior for drop-in, if space.",
-    "instructors": [
-      "Sharon Chan"
-    ],
-    "priceText": "from $13.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-05",
-    "lastDate": "2026-11-26",
-    "prices": [
-      {
-        "price": "$20.00",
-        "description": "Activity Fee - Adult for up to 54 years old"
-      },
-      {
-        "price": "$13.00",
-        "description": "Activity Fee - Senior for 55 or more years old"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
     "id": 632401,
     "title": "Total Body Conditioning Aerobics",
     "calendarId": 56,
@@ -49792,43 +49346,6 @@
       },
       {
         "price": "$16.25",
-        "description": "Activity Fee - Senior for 55 or more years old"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 632403,
-    "title": "Total Fitness Aerobics",
-    "calendarId": 56,
-    "centerId": 46,
-    "facilityIds": [
-      525
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/total-fitness-aerobics/632403",
-    "description": "Participants are encouraged to work at their own pace. Total Fitness is a mild to moderate class for people starting fitness activities and seniors. It has warm-up, aerobic, cool down, stretch and strength components. $6+tax/Adult or $3.75+tax/Senior for drop-in, if space.",
-    "instructors": [
-      "Sharon Chan"
-    ],
-    "priceText": "from $13.00",
-    "free": false,
-    "ageMin": 40,
-    "ageMax": 0,
-    "ageText": "40 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-06",
-    "lastDate": "2026-11-27",
-    "prices": [
-      {
-        "price": "$20.00",
-        "description": "Activity Fee - Adult for up to 54 years old"
-      },
-      {
-        "price": "$13.00",
         "description": "Activity Fee - Senior for 55 or more years old"
       },
       {
@@ -50513,9 +50030,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 2,
     "firstDate": "2026-09-08",
     "lastDate": "2026-12-08",
     "prices": [
@@ -50933,9 +50450,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 15,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-16",
     "prices": [
@@ -51508,9 +51025,9 @@
     "ageMin": 0,
     "ageMax": 0,
     "ageText": "All ages",
-    "openings": "5 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 2,
     "firstDate": "2026-12-11",
     "lastDate": "2026-12-11",
     "prices": [
@@ -51655,39 +51172,6 @@
     ]
   },
   {
-    "id": 632695,
-    "title": "Zumba Gold/ Gold Toning (Nov)",
-    "calendarId": 56,
-    "centerId": 55,
-    "facilityIds": [
-      653
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/zumba-gold-gold-toning-nov/632695",
-    "description": "A low-impact dance-fitness class designed for seniors and beginners. Enjoy upbeat Latin rhythms like salsa and merengue while using light toning sticks for a fun, full-body workout. The combination of easy dance moves and gentle strength training helps maintain healthy muscles, improve balance, flexibility, and heart health, and prevent the loss of muscle mass and strength. Come ready to have fun and tone your muscles—leave feeling energized, stronger, and empowered. Registration required (drop-in $8.50 + tax). <br />NO CLASS NOV. 11.",
-    "instructors": [
-      "Kayo Echizenya"
-    ],
-    "priceText": "$21.00",
-    "free": false,
-    "ageMin": 45,
-    "ageMax": 0,
-    "ageText": "45 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-04",
-    "lastDate": "2026-11-25",
-    "prices": [
-      {
-        "price": "$21.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Discount - PB - Taxable: for Customer"
-      }
-    ]
-  },
-  {
     "id": 632697,
     "title": "Zumba Gold/ Gold Toning (Dec)",
     "calendarId": 56,
@@ -51705,9 +51189,9 @@
     "ageMin": 45,
     "ageMax": 0,
     "ageText": "45 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-23",
     "prices": [
@@ -52319,9 +51803,9 @@
     "ageMin": 0,
     "ageMax": 0,
     "ageText": "All ages",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07"
   },
@@ -52791,9 +52275,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "1 opening remaining",
+    "availability": "open",
+    "spaces": 1,
     "firstDate": "2026-11-26",
     "lastDate": "2026-12-24",
     "prices": [
@@ -53002,9 +52486,9 @@
     "ageMin": 9,
     "ageMax": 11,
     "ageText": "Age at least 9 yrs but less than 11y 11m 4w",
-    "openings": "4 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 3,
     "firstDate": "2026-09-14",
     "lastDate": "2026-12-07"
   },
@@ -54152,9 +53636,9 @@
     "ageMin": 9,
     "ageMax": 12,
     "ageText": "Age at least 9 yrs but less than 12y 11m 4w",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2026-09-11",
     "lastDate": "2026-12-18"
   },
@@ -56163,9 +55647,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "13 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 10,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01",
     "prices": [
@@ -56315,9 +55799,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "18 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 15,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -56663,9 +56147,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "17 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 17,
+    "spaces": 12,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30",
     "prices": [
@@ -58431,9 +57915,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "13 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 12,
     "firstDate": "2026-09-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -58987,9 +58471,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "13 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 2,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30",
     "prices": [
@@ -59403,9 +58887,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01"
   },
@@ -59475,9 +58959,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01"
   },
@@ -59547,9 +59031,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "20 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 15,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01"
   },
@@ -59619,9 +59103,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "18 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 11,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -60203,9 +59687,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 21,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03",
     "prices": [
@@ -60341,9 +59825,9 @@
     "ageMin": 8,
     "ageMax": 99,
     "ageText": "Age at least 8 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 21,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03",
     "prices": [
@@ -60691,9 +60175,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "1 opening remaining",
+    "availability": "open",
+    "spaces": 1,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30",
     "prices": [
@@ -60853,9 +60337,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07"
   },
@@ -60959,9 +60443,9 @@
     "ageMin": 40,
     "ageMax": 0,
     "ageText": "40 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -61145,9 +60629,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 15,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -61543,9 +61027,9 @@
     "ageMin": 7,
     "ageMax": 0,
     "ageText": "7 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-09-20",
     "lastDate": "2026-12-06",
     "prices": [
@@ -61611,9 +61095,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 4,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03",
     "prices": [
@@ -62359,9 +61843,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "17 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 17,
+    "spaces": 10,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30",
     "prices": [
@@ -62497,9 +61981,9 @@
     "ageMin": 15,
     "ageMax": 100,
     "ageText": "Age at least 15y 10m but less than 100y 10m",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2026-12-04",
     "lastDate": "2026-12-04",
     "prices": [
@@ -62749,9 +62233,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 18,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -62887,9 +62371,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "20 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 17,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -63025,9 +62509,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 20,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03",
     "prices": [
@@ -63301,9 +62785,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2026-11-01",
     "lastDate": "2026-12-13",
     "prices": [
@@ -63369,9 +62853,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 9,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30",
     "prices": [
@@ -63672,9 +63156,9 @@
     "ageMin": 0,
     "ageMax": 99,
     "ageText": "Age less than 99 yrs",
-    "openings": "9 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 6,
     "firstDate": "2026-12-18",
     "lastDate": "2026-12-18",
     "prices": [
@@ -64263,9 +63747,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "2 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 2,
+    "spaces": 1,
     "firstDate": "2026-12-05",
     "lastDate": "2026-12-05"
   },
@@ -64423,9 +63907,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "5 openings remaining",
-    "availability": "open",
-    "spaces": 5,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30",
     "prices": [
@@ -64719,9 +64203,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 7,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -64833,9 +64317,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 18,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -64947,9 +64431,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 19,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03",
     "prices": [
@@ -65227,9 +64711,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30",
     "prices": [
@@ -65339,9 +64823,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 10,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01",
     "prices": [
@@ -65451,9 +64935,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -65565,9 +65049,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 12,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -65865,9 +65349,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -66209,30 +65692,6 @@
     "spaces": 24,
     "firstDate": "2026-12-04",
     "lastDate": "2026-12-04"
-  },
-  {
-    "id": 636817,
-    "title": "Youth Volleyball Drop-in - Friday Night (Session1)",
-    "calendarId": 43,
-    "centerId": 35,
-    "facilityIds": [
-      307
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/youth-volleyball-drop-in---friday-night-session1/636817",
-    "description": "<p><b><i>All levels welcome! </i></b></p><p><b><i>Sessions are supervised by a Youth Program Assistant I/II or Community Youth Worker, but there is no instructor for this program.</i></b></p><p><i>Please note the session can accommodate up to 36 players maximum. REGISTRATION IS REQUIRED. Please check-in with a Youth Staff upon arrival.</i></p><p><b>Please do not register back-to-back session. Staff has the right to withdraw you from the other session to create space for other youth. There will be a waitlist on the day of, please speak to a youth staff to write your name down. The waitlist is not guaranteed. </b></p><p>Welcome to our youth gym programs at Killarney Community Centre! Looking to get back into the game and tune up your skills? Come by to bump, set, and spike! Youth staff will help organize games and rotations. Please note the following rules to be followed in the gymnasium:</p><p><b>How to Play:</b></p><ul><li>Competition is permitted</li><li>Wash your hands before and after play</li><li>No food or drink in the gymnasium</li><li>Use appropriate and respectful language.</li><li>Respect the equipment (volleyballs, nets, etc.).</li><li>Respect direction from Killarney staff and be kind to other youth.</li></ul><p>If you have any further inquiries, please call the Killarney Youth Office at 604-718-8212.</p>",
-    "instructors": [
-      "Britannia 55+ Team"
-    ],
-    "priceText": "Free",
-    "free": true,
-    "ageMin": 12,
-    "ageMax": 18,
-    "ageText": "Age at least 12 yrs but less than 18y 11m 4w",
-    "openings": "24 openings remaining",
-    "availability": "open",
-    "spaces": 24,
-    "firstDate": "2026-12-11",
-    "lastDate": "2026-12-11"
   },
   {
     "id": 636819,
@@ -66920,9 +66379,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "15 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 7,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01",
     "prices": [
@@ -67164,9 +66623,9 @@
     "ageMin": 8,
     "ageMax": 99,
     "ageText": "Age at least 8 yrs but less than 99 yrs",
-    "openings": "19 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 12,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01",
     "prices": [
@@ -67338,9 +66797,9 @@
     "ageMin": 8,
     "ageMax": 99,
     "ageText": "Age at least 8 yrs but less than 99 yrs",
-    "openings": "20 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 9,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02",
     "prices": [
@@ -68069,9 +67528,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "16 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 18,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07"
   },
@@ -68164,6 +67623,30 @@
     "spaces": 100,
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-20"
+  },
+  {
+    "id": 639121,
+    "title": "Group Fitness - FUNctional Fitness",
+    "calendarId": 56,
+    "centerId": 35,
+    "facilityIds": [
+      313
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/group-fitness---functional-fitness/639121",
+    "description": "All Levels Welcome. This low impact class focuses on strength and control in order to expand upon usable ranges of motion, articular resilience (i.e. load-bearing capacity), overall joint health and focuses on improving mobility.<br />Adding these principles into your fitness routine can be a huge game-changer for your flexibility &amp; mobility!<p><i>This is a DROP-IN CLASS ONLY and will show as \"Activity is Full\" on-line. Class participation is limited to 25 drop-in participants based on a first come first served basis.</i></p><i><br /></i><i>Drop-in fees: Adult $5.53 Youth/Seniors $4.15<br /></i><i><br /></i><b>Group Fitness Drop-in Policy</b>Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on first come, first served.",
+    "instructors": [
+      "Keiko Murakami"
+    ],
+    "priceText": "$5.53",
+    "free": false,
+    "ageMin": 13,
+    "ageMax": 0,
+    "ageText": "13 yrs +",
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
+    "firstDate": "2027-01-20",
+    "lastDate": "2027-03-24"
   },
   {
     "id": 639126,
@@ -70945,9 +70428,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 14,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03",
     "prices": [
@@ -71083,9 +70566,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "20 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 3,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03"
   },
@@ -71279,9 +70762,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2027-01-04",
     "lastDate": "2027-02-22",
     "prices": [
@@ -72626,9 +72109,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "18 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 17,
     "firstDate": "2027-01-05",
     "lastDate": "2027-02-23",
     "prices": [
@@ -72668,6 +72151,40 @@
     "prices": [
       {
         "price": "$178.75",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
+    "id": 640178,
+    "title": "Pickleball Jamboree Soft Game Edition 3.0+ with Instruction",
+    "calendarId": 15,
+    "centerId": 53,
+    "facilityIds": [
+      285
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/pickleball-jamboree-soft-game-edition-3-0-with-instruction/640178",
+    "description": "A friendly before work game play session for anybody committed to thoughtful pickleball. Emphasis on point construction, shot placement, smart positioning, and the chess match that is pickleball. Scramble format. Not for beginners, not for bangers. Tips will be offered from coach. Contact chris@pbjamboree.com for questions about suitability.No class Feb 8, 15 &amp; 22, March 1 &amp; 29",
+    "instructors": [
+      "Chris Koentges"
+    ],
+    "priceText": "$132.75",
+    "free": false,
+    "ageMin": 16,
+    "ageMax": 0,
+    "ageText": "16 yrs +",
+    "openings": "1 opening remaining",
+    "availability": "open",
+    "spaces": 1,
+    "firstDate": "2027-01-18",
+    "lastDate": "2027-04-19",
+    "prices": [
+      {
+        "price": "$132.75",
         "description": "Standard charge"
       },
       {
@@ -72830,9 +72347,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2027-01-11",
     "lastDate": "2027-02-22",
     "prices": [
@@ -73600,9 +73117,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2027-01-04",
     "lastDate": "2027-04-19",
     "prices": [
@@ -73632,9 +73149,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2027-01-07",
     "lastDate": "2027-04-22",
     "prices": [
@@ -74997,9 +74514,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02"
   },
@@ -75063,9 +74580,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2026-12-11",
     "lastDate": "2026-12-11"
   },
@@ -75085,9 +74602,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -76366,9 +75882,9 @@
     "ageMin": 50,
     "ageMax": 0,
     "ageText": "50 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "16 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 16,
     "firstDate": "2027-01-09",
     "lastDate": "2027-02-27",
     "prices": [
@@ -76876,9 +76392,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-13",
     "lastDate": "2027-02-17",
     "prices": [
@@ -77901,9 +77417,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "23 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 23,
+    "spaces": 21,
     "firstDate": "2027-01-04",
     "lastDate": "2027-02-22",
     "prices": [
@@ -78513,9 +78029,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "25 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 25,
+    "spaces": 23,
     "firstDate": "2027-01-10",
     "lastDate": "2027-02-21",
     "prices": [
@@ -78547,9 +78063,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "25 openings remaining",
+    "openings": "24 openings remaining",
     "availability": "open",
-    "spaces": 25,
+    "spaces": 24,
     "firstDate": "2027-01-10",
     "lastDate": "2027-02-21",
     "prices": [
@@ -80457,9 +79973,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "2 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 2,
+    "spaces": 1,
     "firstDate": "2026-12-03",
     "lastDate": "2026-12-03"
   },
@@ -82139,9 +81655,9 @@
     "ageMin": 0,
     "ageMax": 1,
     "ageText": "Age at least 2m but less than 1y 6m 4w",
-    "openings": "10 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 8,
     "firstDate": "2027-01-18",
     "lastDate": "2027-03-08",
     "prices": [
@@ -82309,9 +81825,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 4w",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-14",
     "prices": [
@@ -82343,9 +81859,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m 4w",
-    "openings": "3 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 2,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-14",
     "prices": [
@@ -82479,9 +81995,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 4w",
-    "openings": "4 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 3,
     "firstDate": "2027-01-14",
     "lastDate": "2027-03-11",
     "prices": [
@@ -82513,9 +82029,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 4w",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2027-01-14",
     "lastDate": "2027-03-11",
     "prices": [
@@ -82560,6 +82076,40 @@
       {
         "price": "50.00%",
         "description": "Leisure Access - CCA: for having 1 to 1 registrations in any activity in 2027 Community Centre - Winter: 2027 Winter Killarney"
+      }
+    ]
+  },
+  {
+    "id": 641885,
+    "title": "Strikewell Adult Boxing Level 1 - Set 1",
+    "calendarId": 56,
+    "centerId": 35,
+    "facilityIds": [
+      309
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/strikewell-adult-boxing-level-1---set-1/641885",
+    "description": "Space Permitting – Drop-in $25<br />Level 1 introduces the fundamentals including proper stance, footwork, basic punches, and defensive movements while incorporating boxing-specific conditioning to improve overall fitness and confidence. This non-contact class is led by a Boxing Canada certified coach and focuses on building coordination, balance, and foundational boxing skills in a supportive environment suitable for all fitness levels.<br />Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor.",
+    "instructors": [
+      "Strikewell Boxing"
+    ],
+    "priceText": "$80.00",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "16 openings remaining",
+    "availability": "open",
+    "spaces": 16,
+    "firstDate": "2027-01-18",
+    "lastDate": "2027-02-08",
+    "prices": [
+      {
+        "price": "$80.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
       }
     ]
   },
@@ -84909,6 +84459,40 @@
     ]
   },
   {
+    "id": 641998,
+    "title": "Strikewell Adult Boxing Level 2 - Set 1",
+    "calendarId": 56,
+    "centerId": 35,
+    "facilityIds": [
+      309
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/strikewell-adult-boxing-level-2---set-1/641998",
+    "description": "Space Permitting – Drop-in $25<br />Level 2 is designed for participants who have completed Level 1 or have prior boxing experience. This program focuses on refining technique, executing advanced punch combinations, improving movement, and enhancing endurance through challenging drills, partner work, and controlled skill application.<i><br /></i>Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor.",
+    "instructors": [
+      "Strikewell Boxing"
+    ],
+    "priceText": "$80.00",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "16 openings remaining",
+    "availability": "open",
+    "spaces": 16,
+    "firstDate": "2027-01-18",
+    "lastDate": "2027-02-08",
+    "prices": [
+      {
+        "price": "$80.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
     "id": 642007,
     "title": "Strikewell Youth Boxing Level 1",
     "calendarId": 56,
@@ -85082,6 +84666,54 @@
     "availability": "open",
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-09"
+  },
+  {
+    "id": 642017,
+    "title": "Group Fitness - BoxerFit",
+    "calendarId": 56,
+    "centerId": 35,
+    "facilityIds": [
+      309
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/group-fitness---boxerfit/642017",
+    "description": "<p>All levels: A high-energy boxing fitness class that combines real boxing technique, conditioning, and full-body workouts for all fitness levels. Build strength, endurance, coordination, and confidence through dynamic drills, bag work, and functional training in a motivating, supportive environment</p><br /><i>This is a DROP-IN CLASS ONLY and will show as \"Activity is Full\" on-line. Class participation is limited to 25 drop-in participants based on a first come first served basis.</i><i><br /></i><br /><i>Drop-in fees: Adult $5.53 Youth/Seniors $4.15<br /></i><i><br /></i><b>Group Fitness Drop-in Policy</b>Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on first come, first served.",
+    "instructors": [
+      "Strikewell Boxing"
+    ],
+    "priceText": "$5.53",
+    "free": false,
+    "ageMin": 13,
+    "ageMax": 0,
+    "ageText": "13 yrs +",
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
+    "firstDate": "2027-01-19",
+    "lastDate": "2027-03-30"
+  },
+  {
+    "id": 642018,
+    "title": "Group Fitness - BoxerFit",
+    "calendarId": 56,
+    "centerId": 35,
+    "facilityIds": [
+      309
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/group-fitness---boxerfit/642018",
+    "description": "<p>All levels: A high-energy boxing fitness class that combines real boxing technique, conditioning, and full-body workouts for all fitness levels. Build strength, endurance, coordination, and confidence through dynamic drills, bag work, and functional training in a motivating, supportive environment</p><br /><i>This is a DROP-IN CLASS ONLY and will show as \"Activity is Full\" on-line. Class participation is limited to 25 drop-in participants based on a first come first served basis.</i><i><br /></i><br /><i>Drop-in fees: Adult $5.53 Youth/Seniors $4.15<br /></i><i><br /></i><b>Group Fitness Drop-in Policy</b>Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on first come, first served.",
+    "instructors": [
+      "Strikewell Boxing"
+    ],
+    "priceText": "$5.53",
+    "free": false,
+    "ageMin": 13,
+    "ageMax": 0,
+    "ageText": "13 yrs +",
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
+    "firstDate": "2027-01-21",
+    "lastDate": "2027-03-25"
   },
   {
     "id": 642020,
@@ -91486,7 +91118,7 @@
     "openings": "12 openings remaining",
     "availability": "open",
     "spaces": 12,
-    "firstDate": "2027-01-05",
+    "firstDate": "2027-01-12",
     "lastDate": "2027-03-09",
     "prices": [
       {
@@ -91688,9 +91320,9 @@
     "ageMin": 15,
     "ageMax": 0,
     "ageText": "15 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-07",
     "prices": [
@@ -93441,6 +93073,64 @@
     "prices": [
       {
         "price": "$125.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
+    "id": 642928,
+    "title": "Muay Thai Kickboxing - Free Demo Class",
+    "calendarId": 56,
+    "centerId": 35,
+    "facilityIds": [
+      309
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/muay-thai-kickboxing---free-demo-class/642928",
+    "description": "FREE DEMO CLASS<br />Join Edwin Delacruz for some Muay Thai style kickboxing! This class will focus on body strengthening exercises followed by throwing punches and kicks to the air. Proper footwork, punching and kicking techniques will be taught. Will advance to hitting focus pads from hitting the air. There will be no sparring in this class, just be prepared for a good and fun workout. No prior experience necessary.<i><br /></i>Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor.<p><b>Activity Drop-in Policy</b></p><p>Drop-ins are accepted in programs where stated “Space Permitting - Drop-in fees”… Drop-in patrons can register their spot 15 minutes prior to program start time in person ONLY, based on 1st come 1st served. <b>IMPORTANT</b>: If maximum program capacity has already been met with registered patrons no drop-ins will be permitted, regardless of no-show patrons.</p>",
+    "instructors": [
+      "Edwin Dela Cruz"
+    ],
+    "priceText": "Free",
+    "free": true,
+    "ageMin": 16,
+    "ageMax": 0,
+    "ageText": "16 yrs +",
+    "openings": "20 openings remaining",
+    "availability": "open",
+    "spaces": 20,
+    "firstDate": "2027-01-20",
+    "lastDate": "2027-01-20"
+  },
+  {
+    "id": 642931,
+    "title": "Muay Thai Kickboxing",
+    "calendarId": 56,
+    "centerId": 35,
+    "facilityIds": [
+      309
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/muay-thai-kickboxing/642931",
+    "description": "Space Permitting – Drop-in $16<br />Join Edwin Delacruz for some Muay Thai style kickboxing! This class will focus on body strengthening exercises followed by throwing punches and kicks to the air. Proper footwork, punching and kicking techniques will be taught. Will advance to hitting focus pads from hitting the air. There will be no sparring in this class, just be prepared for a good and fun workout. No prior experience necessary. <br /><i><br /></i>Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor.<p><b>Activity Drop-in Policy</b></p><p>Drop-ins are accepted in programs where stated “Space Permitting - Drop-in fees”… Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on 1st come 1st served. <b>IMPORTANT</b>: If maximum program capacity has already been met with registered patrons no drop-ins will be permitted, regardless of no-show patrons.</p>",
+    "instructors": [
+      "Edwin Dela Cruz"
+    ],
+    "priceText": "$75.00",
+    "free": false,
+    "ageMin": 16,
+    "ageMax": 0,
+    "ageText": "16 yrs +",
+    "openings": "20 openings remaining",
+    "availability": "open",
+    "spaces": 20,
+    "firstDate": "2027-01-22",
+    "lastDate": "2027-02-19",
+    "prices": [
+      {
+        "price": "$75.00",
         "description": "Standard charge"
       },
       {
@@ -95337,9 +95027,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 12,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-09",
     "prices": [
@@ -95371,9 +95061,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 5,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-19",
     "prices": [
@@ -97146,9 +96836,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 19,
     "firstDate": "2027-01-12",
     "lastDate": "2027-03-30",
     "prices": [
@@ -98727,9 +98417,9 @@
     "ageMin": 10,
     "ageMax": 15,
     "ageText": "Age at least 10 yrs but less than 15y 11m 4w",
-    "openings": "10 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 8,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-08",
     "prices": [
@@ -98761,9 +98451,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-12",
     "lastDate": "2027-02-16",
     "prices": [
@@ -102844,9 +102534,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-24",
     "prices": [
@@ -102876,9 +102566,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "5 openings remaining",
-    "availability": "open",
-    "spaces": 5,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-28",
     "prices": [
@@ -103128,9 +102818,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-23",
     "prices": [
@@ -111576,9 +111266,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 8,
     "firstDate": "2027-01-05",
     "lastDate": "2027-02-09",
     "prices": [
@@ -111610,9 +111300,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "6 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 4,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-22"
   },
@@ -111634,9 +111324,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "7 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 5,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-24"
   },
@@ -111658,9 +111348,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-19"
   },
@@ -115716,7 +115406,7 @@
     "instructors": [
       "Amanda Torres"
     ],
-    "priceText": "$60.00",
+    "priceText": "$120.00",
     "free": false,
     "ageMin": 14,
     "ageMax": 0,
@@ -115728,7 +115418,7 @@
     "lastDate": "2027-01-26",
     "prices": [
       {
-        "price": "$60.00",
+        "price": "$120.00",
         "description": "Standard charge"
       },
       {
@@ -115750,7 +115440,7 @@
     "instructors": [
       "Amanda Torres"
     ],
-    "priceText": "$60.00",
+    "priceText": "$120.00",
     "free": false,
     "ageMin": 6,
     "ageMax": 13,
@@ -115762,7 +115452,7 @@
     "lastDate": "2027-01-29",
     "prices": [
       {
-        "price": "$60.00",
+        "price": "$120.00",
         "description": "Standard charge"
       },
       {
@@ -116235,6 +115925,40 @@
     "prices": [
       {
         "price": "$200.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
+    "id": 648477,
+    "title": "AI Foundations",
+    "calendarId": 56,
+    "centerId": 48,
+    "facilityIds": [
+      572
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/ai-foundations/648477",
+    "description": "For decades, artificial intelligence (AI) has been featured in movies and novels. This course tackles the myths and misconceptions about AI. Join us for a lively, interactive class where fun tasks are assigned. A final project will allow students to showcase a creative project such as a story, art or video. Students will discover how AI can be applied to your lifestyle, hobbies and working life. This course covers discussions of ethics and identity protection.",
+    "instructors": [
+      "Ingrid Schneller"
+    ],
+    "priceText": "$85.00",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "12 openings remaining",
+    "availability": "open",
+    "spaces": 12,
+    "firstDate": "2027-01-21",
+    "lastDate": "2027-02-25",
+    "prices": [
+      {
+        "price": "$85.00",
         "description": "Standard charge"
       },
       {
@@ -117221,6 +116945,40 @@
     "lastDate": "2027-01-11"
   },
   {
+    "id": 648868,
+    "title": "Bellydancing for All Levels",
+    "calendarId": 56,
+    "centerId": 42,
+    "facilityIds": [
+      406
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/bellydancing-for-all-levels/648868",
+    "description": "<p>Belly Dance has a rich history and offers numerous health benefits. Shimmies and rolls in these positive, fun and highly expressive dance sessions that focus primarily on movements of the hips and torso. Bellydancing emphasizing core engagement, posture, and exploring movements at your own pace for empowerment and fitness.</p><p>No Class Feb 15.</p>Drop-in $22",
+    "instructors": [
+      "Emmy Chan"
+    ],
+    "priceText": "$180.00",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "25 openings remaining",
+    "availability": "open",
+    "spaces": 25,
+    "firstDate": "2027-01-18",
+    "lastDate": "2027-03-22",
+    "prices": [
+      {
+        "price": "$180.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
     "id": 648870,
     "title": "BODY - Iyengar Yoga with Renee Dawn",
     "calendarId": 6,
@@ -117674,6 +117432,40 @@
     "prices": [
       {
         "price": "$10.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
+    "id": 648914,
+    "title": "Alaia Dance",
+    "calendarId": 56,
+    "centerId": 42,
+    "facilityIds": [
+      406
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/alaia-dance/648914",
+    "description": "<p>Alaia is an expressive movement art that weaves guided choreography, sensory awareness, flow, and play into a field of coherence. Moving beyond isolated steps, you enter a more fluid relationship with the body, developing strength and agility while awakening vitality and deeper presence. The experience moves through a range of movement, from higher-energy sequences to restorative stillness, creating space to feel alive, grounded, and more connected to yourself.</p>Drop-in $20<p>If you have any questions please contact the instructor at info@AlaiaDance.com</p>",
+    "instructors": [
+      "Jasjit Rai"
+    ],
+    "priceText": "$80.00",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "25 openings remaining",
+    "availability": "open",
+    "spaces": 25,
+    "firstDate": "2027-01-20",
+    "lastDate": "2027-02-17",
+    "prices": [
+      {
+        "price": "$80.00",
         "description": "Standard charge"
       },
       {
@@ -118950,9 +118742,9 @@
     "ageMin": 9,
     "ageMax": 12,
     "ageText": "Age at least 9 yrs but less than 12 yrs",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-08",
     "prices": [
@@ -118984,9 +118776,9 @@
     "ageMin": 12,
     "ageMax": 17,
     "ageText": "Age at least 12 yrs but less than 17 yrs",
-    "openings": "15 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 10,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-08",
     "prices": [
@@ -119110,9 +118902,9 @@
     "ageMin": 7,
     "ageMax": 13,
     "ageText": "Age at least 7 yrs but less than 13 yrs",
-    "openings": "12 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 10,
     "firstDate": "2027-01-06",
     "lastDate": "2027-02-03",
     "prices": [
@@ -119160,9 +118952,9 @@
     "ageMin": 7,
     "ageMax": 13,
     "ageText": "Age at least 7 yrs but less than 13 yrs",
-    "openings": "14 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 11,
     "firstDate": "2027-01-06",
     "lastDate": "2027-02-03",
     "prices": [
@@ -119260,9 +119052,9 @@
     "ageMin": 8,
     "ageMax": 17,
     "ageText": "Age at least 8 yrs but less than 17 yrs",
-    "openings": "9 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 5,
     "firstDate": "2027-01-10",
     "lastDate": "2027-02-07",
     "prices": [
@@ -119360,9 +119152,9 @@
     "ageMin": 8,
     "ageMax": 17,
     "ageText": "Age at least 8 yrs but less than 17 yrs",
-    "openings": "4 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 1,
     "firstDate": "2027-01-10",
     "lastDate": "2027-02-07",
     "prices": [
@@ -120525,9 +120317,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "3 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 2,
     "firstDate": "2027-01-15",
     "lastDate": "2027-02-19",
     "prices": [
@@ -120559,9 +120351,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 9,
     "firstDate": "2027-01-15",
     "lastDate": "2027-02-19",
     "prices": [
@@ -124566,9 +124358,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-29",
     "lastDate": "2026-11-29"
   },
@@ -125157,9 +124948,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-12",
     "prices": [
@@ -127524,9 +127315,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "1 opening remaining",
+    "availability": "open",
+    "spaces": 1,
     "firstDate": "2026-12-23",
     "lastDate": "2026-12-23",
     "prices": [
@@ -128238,6 +128029,74 @@
     ]
   },
   {
+    "id": 651720,
+    "title": "Zumba",
+    "calendarId": 56,
+    "centerId": 50,
+    "facilityIds": [
+      599
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/zumba/651720",
+    "description": "This is a Latin-inspired dance-fitness class that incorporates Latin and international music and dance movements, creating a dynamic, exhilarating, and effective fitness program. It combines high energy and motivating music with unique moves and combinations that allow the Zumba participants to dance away their worries and exercise to benefit their health. Drop-in $13, if space permits. No session Feb 15th",
+    "instructors": [
+      "Kharytia Bilash"
+    ],
+    "priceText": "$115.50",
+    "free": false,
+    "ageMin": 18,
+    "ageMax": 0,
+    "ageText": "18 yrs +",
+    "openings": "20 openings remaining",
+    "availability": "open",
+    "spaces": 20,
+    "firstDate": "2027-01-18",
+    "lastDate": "2027-03-22",
+    "prices": [
+      {
+        "price": "$115.50",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
+    "id": 651721,
+    "title": "Zumba",
+    "calendarId": 56,
+    "centerId": 50,
+    "facilityIds": [
+      599
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/zumba/651721",
+    "description": "This is a Latin-inspired dance-fitness class that incorporates Latin and international music and dance movements, creating a dynamic, exhilarating, and effective fitness program. It combines high energy and motivating music with unique moves and combinations that allow the Zumba participants to dance away their worries and exercise to benefit their health. Drop-in $13, if space permits.",
+    "instructors": [
+      "Kharytia Bilash"
+    ],
+    "priceText": "$127.05",
+    "free": false,
+    "ageMin": 18,
+    "ageMax": 0,
+    "ageText": "18 yrs +",
+    "openings": "20 openings remaining",
+    "availability": "open",
+    "spaces": 20,
+    "firstDate": "2027-01-20",
+    "lastDate": "2027-03-31",
+    "prices": [
+      {
+        "price": "$127.05",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
     "id": 651726,
     "title": "Watercolour Basics & Beyond",
     "calendarId": 26,
@@ -128890,9 +128749,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2027-01-14",
     "lastDate": "2027-03-11",
     "prices": [
@@ -129213,9 +129072,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09"
   },
@@ -129235,9 +129094,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-16",
     "lastDate": "2026-12-16"
   },
@@ -129885,9 +129744,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 20,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30"
   },
@@ -129910,9 +129769,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "28 openings remaining",
+    "openings": "25 openings remaining",
     "availability": "open",
-    "spaces": 28,
+    "spaces": 25,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-01"
   },
@@ -129935,9 +129794,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "30 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 30,
+    "spaces": 23,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02"
   },
@@ -130305,9 +130164,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 10,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-08",
     "prices": [
@@ -130407,9 +130266,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-04",
     "lastDate": "2027-02-08",
     "prices": [
@@ -130791,9 +130650,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 7,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-11",
     "prices": [
@@ -132509,9 +132368,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "35 openings remaining",
+    "openings": "34 openings remaining",
     "availability": "open",
-    "spaces": 35,
+    "spaces": 34,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-09",
     "prices": [
@@ -132543,9 +132402,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "22 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 19,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-25",
     "prices": [
@@ -132578,9 +132437,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "27 openings remaining",
+    "openings": "26 openings remaining",
     "availability": "open",
-    "spaces": 27,
+    "spaces": 26,
     "firstDate": "2027-01-13",
     "lastDate": "2027-03-10",
     "prices": [
@@ -132748,9 +132607,9 @@
     "ageMin": 6,
     "ageMax": 9,
     "ageText": "Age at least 6 yrs but less than 9 yrs",
-    "openings": "3 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 2,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-13",
     "prices": [
@@ -132782,9 +132641,9 @@
     "ageMin": 9,
     "ageMax": 13,
     "ageText": "Age at least 9 yrs but less than 13 yrs",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-13",
     "prices": [
@@ -133206,9 +133065,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2026-11-30",
     "lastDate": "2026-11-30",
     "prices": [
@@ -133798,9 +133657,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "5 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 6,
     "firstDate": "2026-11-30",
     "lastDate": "2026-12-14",
     "prices": [
@@ -134550,9 +134409,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 15,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-02"
   },
@@ -134778,9 +134637,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "23 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 23,
+    "spaces": 21,
     "firstDate": "2027-01-09",
     "lastDate": "2027-01-09",
     "prices": [
@@ -135099,9 +134958,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "7 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 6,
     "firstDate": "2026-12-14",
     "lastDate": "2026-12-14",
     "prices": [
@@ -135167,9 +135026,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3y 9m but less than 5y 11m",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-27",
     "prices": [
@@ -135201,9 +135060,9 @@
     "ageMin": 5,
     "ageMax": 7,
     "ageText": "Age at least 5y 9m but less than 7y 11m",
-    "openings": "17 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 17,
+    "spaces": 14,
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-27",
     "prices": [
@@ -135235,9 +135094,9 @@
     "ageMin": 7,
     "ageMax": 10,
     "ageText": "Age at least 7y 9m but less than 10y 11m",
-    "openings": "20 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 18,
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-27",
     "prices": [
@@ -135274,5 +135133,202 @@
     "spaces": 19,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08"
+  },
+  {
+    "id": 654737,
+    "title": "Aquafit - Shallow Moderate",
+    "calendarId": 55,
+    "centerId": 10,
+    "facilityIds": [
+      16
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/aquafit---shallow-moderate/654737",
+    "description": "<p>Shallow aquafit </p><p>This 50-minute Aquafit class is imbedded in a 90-minute Swim Session. Aquafit is a moderately paced and energizing class that utilizes water resistance for a variety of exercise combinations with warm up, cardio, strength, stretch and cool down components, designed for participants who want to increase their fitness and muscular endurance.<br />Hot Tub access is limited and is first come first serve. Recommended maximum of 10 minutes. Saunas and steam rooms are not available at all locations.<br />Please call the facility for more details.<br /></p>",
+    "instructors": [
+      "TBA Instructor"
+    ],
+    "priceText": "",
+    "free": false,
+    "ageMin": 13,
+    "ageMax": 0,
+    "ageText": "13 yrs +",
+    "openings": "19 openings remaining",
+    "availability": "open",
+    "spaces": 19,
+    "firstDate": "2026-12-09",
+    "lastDate": "2026-12-09"
+  },
+  {
+    "id": 654738,
+    "title": "Aquafit - Shallow Moderate",
+    "calendarId": 55,
+    "centerId": 10,
+    "facilityIds": [
+      16
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/aquafit---shallow-moderate/654738",
+    "description": "<p>Shallow aquafit </p><p>This 60-minute Aquafit class is imbedded in a 90-minute Swim Session. Aquafit is a moderately paced and energizing class that utilizes water resistance for a variety of exercise combinations with warm up, cardio, strength, stretch and cool down components, designed for participants who want to increase their fitness and muscular endurance.<br></p>",
+    "instructors": [
+      "Non Instructional"
+    ],
+    "priceText": "",
+    "free": false,
+    "ageMin": 55,
+    "ageMax": 0,
+    "ageText": "55 yrs +",
+    "openings": "19 openings remaining",
+    "availability": "open",
+    "spaces": 19,
+    "firstDate": "2026-12-11",
+    "lastDate": "2026-12-11"
+  },
+  {
+    "id": 654747,
+    "title": "Journey Basketball: Junior Ballers (6-8yrs)",
+    "calendarId": 10,
+    "centerId": 35,
+    "facilityIds": [
+      307
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/journey-basketball-junior-ballers-6-8yrs/654747",
+    "description": "Beginner: Recommended age is 6-8 years.Journey Basketball for 6- to 8-year-olds is an engaging and educational initiative designed to introduce young athletes to the fundamentals of basketball. Through a mix of interactive drills, fun exercises, and skill-building activities, this program aims to instill a strong foundation in dribbling, shooting, passing, and basic game strategies. With an emphasis on fostering teamwork, sportsmanship, and a love for the game, our experienced coaches guide participants through a supportive and encouraging environment, ensuring each child develops their skills while enjoying the sport.<br /><em>Participants are encouraged to bring their own usable basketball if they have one, but will be provided a basketball for the session if they don't.</em><p>If you have any further inquiries, please contact the Killarney Youth Office at 604-718-8212</p><p>No class on Statutory Holidays</p>",
+    "instructors": [
+      "Journey Basketball Association",
+      "Britannia 55+ Team"
+    ],
+    "priceText": "$120.00",
+    "free": false,
+    "ageMin": 6,
+    "ageMax": 8,
+    "ageText": "Age at least 6 yrs but less than 8y 11m 3w",
+    "openings": "20 openings remaining",
+    "availability": "open",
+    "spaces": 20,
+    "firstDate": "2027-01-07",
+    "lastDate": "2027-03-11",
+    "prices": [
+      {
+        "price": "$120.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
+    "id": 654748,
+    "title": "Public Swim",
+    "calendarId": 55,
+    "centerId": 56,
+    "facilityIds": [
+      203
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/public-swim/654748",
+    "description": "<p>Recreational swim for all ages. Children under 8 years old must be accompanied into the water by a guardian 16 years or older and must remain within arm's reach at all times.</p><p>No lanes available.</p><p><strong></strong></p><p><i>*Monthly Flexipass, 10-Visit passes, and Leisure Access passes are accepted for this program</i>.</p><p>For detailed admission fee and discount information please visit: <a href=\"http://vancouver.ca/parks-recreation-culture/fees-charges.aspx\">http://vancouver.ca/parks-recreation-culture/fees-charges.aspx</a><br /></p>",
+    "instructors": [],
+    "priceText": "$7.93",
+    "free": false,
+    "ageMin": 0,
+    "ageMax": 0,
+    "ageText": "All ages",
+    "openings": "60 openings remaining",
+    "availability": "open",
+    "spaces": 60,
+    "firstDate": "2026-12-14",
+    "lastDate": "2027-01-03"
+  },
+  {
+    "id": 654749,
+    "title": "Public Swim",
+    "calendarId": 55,
+    "centerId": 56,
+    "facilityIds": [
+      203
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/public-swim/654749",
+    "description": "<p>Recreational swim for all ages. Children under 8 years old must be accompanied into the water by a guardian 16 years or older and must remain within arm's reach at all times.</p><p>No lanes available.</p><p><strong></strong></p><p><i>*Monthly Flexipass, 10-Visit passes, and Leisure Access passes are accepted for this program</i>.</p><p>For detailed admission fee and discount information please visit: <a href=\"http://vancouver.ca/parks-recreation-culture/fees-charges.aspx\">http://vancouver.ca/parks-recreation-culture/fees-charges.aspx</a><br /></p>",
+    "instructors": [],
+    "priceText": "$7.93",
+    "free": false,
+    "ageMin": 0,
+    "ageMax": 0,
+    "ageText": "All ages",
+    "openings": "60 openings remaining",
+    "availability": "open",
+    "spaces": 60,
+    "firstDate": "2026-12-24",
+    "lastDate": "2026-12-24"
+  },
+  {
+    "id": 654750,
+    "title": "Public Swim",
+    "calendarId": 55,
+    "centerId": 56,
+    "facilityIds": [
+      203
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/public-swim/654750",
+    "description": "<p>Recreational swim for all ages. Children under 8 years old must be accompanied into the water by a guardian 16 years or older and must remain within arm's reach at all times.</p><p>No lanes available.</p><p><strong></strong></p><p><i>*Monthly Flexipass, 10-Visit passes, and Leisure Access passes are accepted for this program</i>.</p><p>For detailed admission fee and discount information please visit: <a href=\"http://vancouver.ca/parks-recreation-culture/fees-charges.aspx\">http://vancouver.ca/parks-recreation-culture/fees-charges.aspx</a><br /></p>",
+    "instructors": [],
+    "priceText": "$7.93",
+    "free": false,
+    "ageMin": 0,
+    "ageMax": 0,
+    "ageText": "All ages",
+    "openings": "60 openings remaining",
+    "availability": "open",
+    "spaces": 60,
+    "firstDate": "2026-12-31",
+    "lastDate": "2026-12-31"
+  },
+  {
+    "id": 654752,
+    "title": "Aquafit - Shallow Moderate",
+    "calendarId": 55,
+    "centerId": 10,
+    "facilityIds": [
+      16
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/aquafit---shallow-moderate/654752",
+    "description": "<p>Shallow aquafit </p><p>This 50-minute Aquafit class is imbedded in a 90-minute Swim Session. Aquafit is a moderately paced and energizing class that utilizes water resistance for a variety of exercise combinations with warm up, cardio, strength, stretch and cool down components, designed for participants who want to increase their fitness and muscular endurance.<br />Hot Tub access is limited and is first come first serve. Recommended maximum of 10 minutes. Saunas and steam rooms are not available at all locations.<br />Please call the facility for more details.<br /></p>",
+    "instructors": [
+      "TBA Instructor"
+    ],
+    "priceText": "",
+    "free": false,
+    "ageMin": 13,
+    "ageMax": 0,
+    "ageText": "13 yrs +",
+    "openings": "19 openings remaining",
+    "availability": "open",
+    "spaces": 19,
+    "firstDate": "2026-12-16",
+    "lastDate": "2026-12-16"
+  },
+  {
+    "id": 654753,
+    "title": "Aquafit - Shallow Moderate",
+    "calendarId": 55,
+    "centerId": 10,
+    "facilityIds": [
+      16
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/aquafit---shallow-moderate/654753",
+    "description": "<p>Shallow aquafit </p><p>This 60-minute Aquafit class is imbedded in a 90-minute Swim Session. Aquafit is a moderately paced and energizing class that utilizes water resistance for a variety of exercise combinations with warm up, cardio, strength, stretch and cool down components, designed for participants who want to increase their fitness and muscular endurance.<br></p>",
+    "instructors": [
+      "Non Instructional"
+    ],
+    "priceText": "",
+    "free": false,
+    "ageMin": 55,
+    "ageMax": 0,
+    "ageText": "55 yrs +",
+    "openings": "19 openings remaining",
+    "availability": "open",
+    "spaces": 19,
+    "firstDate": "2026-12-18",
+    "lastDate": "2026-12-18"
   }
 ]
