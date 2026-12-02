@@ -180,6 +180,11 @@
     "centerId": 55
   },
   {
+    "id": 542,
+    "name": "Board Room",
+    "centerId": 43
+  },
+  {
     "id": 694,
     "name": "Board Room",
     "centerId": 32
@@ -683,6 +688,11 @@
     "id": 593,
     "name": "Kitchen 114",
     "centerId": 50
+  },
+  {
+    "id": 3357,
+    "name": "Kitchen Lounge",
+    "centerId": 57
   },
   {
     "id": 120,
