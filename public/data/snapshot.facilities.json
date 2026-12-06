@@ -440,11 +440,6 @@
     "centerId": 32
   },
   {
-    "id": 447,
-    "name": "Gymnasium",
-    "centerId": 40
-  },
-  {
     "id": 659,
     "name": "Gymnasium",
     "centerId": 55
@@ -468,6 +463,11 @@
     "id": 569,
     "name": "Gymnasium",
     "centerId": 48
+  },
+  {
+    "id": 447,
+    "name": "Gymnasium",
+    "centerId": 40
   },
   {
     "id": 308,
@@ -720,11 +720,6 @@
     "centerId": 40
   },
   {
-    "id": 154,
-    "name": "Lobby",
-    "centerId": 7
-  },
-  {
     "id": 450,
     "name": "Lobby Room",
     "centerId": 40
@@ -758,6 +753,11 @@
     "id": 490,
     "name": "Meeting Room",
     "centerId": 57
+  },
+  {
+    "id": 452,
+    "name": "Meeting Room",
+    "centerId": 40
   },
   {
     "id": 725,
