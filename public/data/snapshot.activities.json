@@ -413,9 +413,9 @@
     "ageMin": 2,
     "ageMax": 6,
     "ageText": "Age at least 2y 11m but less than 6y 11m",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2026-12-01",
     "lastDate": "2026-12-15",
     "prices": [
@@ -481,9 +481,9 @@
     "ageMin": 6,
     "ageMax": 15,
     "ageText": "Age at least 6y 11m but less than 15y 11m",
-    "openings": "21 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 21,
+    "spaces": 20,
     "firstDate": "2026-12-02",
     "lastDate": "2026-12-21",
     "prices": [
@@ -855,9 +855,9 @@
     "ageMin": 18,
     "ageMax": 99,
     "ageText": "Age at least 18 yrs but less than 99 yrs",
-    "openings": "2 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 2,
+    "spaces": 1,
     "firstDate": "2026-09-06",
     "lastDate": "2026-12-13",
     "prices": [
@@ -1486,9 +1486,9 @@
     "ageMin": 5,
     "ageMax": 99,
     "ageText": "Age at least 5y 5m but less than 99 yrs",
-    "openings": "30 openings remaining",
+    "openings": "28 openings remaining",
     "availability": "open",
-    "spaces": 30,
+    "spaces": 28,
     "firstDate": "2026-12-05",
     "lastDate": "2026-12-19",
     "prices": [
@@ -1864,9 +1864,8 @@
     "ageMin": 3,
     "ageMax": 6,
     "ageText": "Age at least 3y 2m but less than 6 yrs",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-01",
     "lastDate": "2026-12-06",
     "prices": [
@@ -1898,9 +1897,8 @@
     "ageMin": 1,
     "ageMax": 4,
     "ageText": "Age at least 1y 9m but less than 4 yrs",
-    "openings": "4 openings remaining",
-    "availability": "open",
-    "spaces": 4,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-01",
     "lastDate": "2026-12-06",
     "prices": [
@@ -2349,9 +2347,9 @@
     "ageMin": 15,
     "ageMax": 99,
     "ageText": "Age at least 15y 11m but less than 99 yrs",
-    "openings": "25 openings remaining",
+    "openings": "24 openings remaining",
     "availability": "open",
-    "spaces": 25,
+    "spaces": 24,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-21",
     "prices": [
@@ -4194,9 +4192,8 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "17 openings remaining",
-    "availability": "open",
-    "spaces": 17,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -4228,9 +4225,8 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "15 openings remaining",
-    "availability": "open",
-    "spaces": 15,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -7009,9 +7005,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -9251,9 +9246,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "22 openings remaining",
-    "availability": "open",
-    "spaces": 22,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -9379,9 +9374,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07",
     "prices": [
@@ -9443,9 +9438,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "22 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 1,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -9507,9 +9502,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07",
     "prices": [
@@ -9605,9 +9600,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "9 openings remaining",
-    "availability": "open",
-    "spaces": 9,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08",
     "prices": [
@@ -9718,72 +9713,6 @@
     ]
   },
   {
-    "id": 623635,
-    "title": "Hip Hop Breakers",
-    "calendarId": 56,
-    "centerId": 58,
-    "facilityIds": [
-      664
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/hip-hop-breakers/623635",
-    "description": "Calling all boys and girls! Let's move and groove! This non-stop action-packed class includes hip hop, basic breakdancing, and dance games that will have your dancer moving to the beats. Through the season we will work on a choreographed dance. Get ready to cheer with gusto! Please bring a filled water bottle each day. For more information, visit www.KirbySnellDance.com.",
-    "instructors": [
-      "Endorphin Rush Dance"
-    ],
-    "priceText": "$91.00",
-    "free": false,
-    "ageMin": 3,
-    "ageMax": 6,
-    "ageText": "Age at least 3 yrs but less than 6 yrs",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-12",
-    "lastDate": "2026-12-05",
-    "prices": [
-      {
-        "price": "$91.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access Discount: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 623636,
-    "title": "Hip Hop",
-    "calendarId": 56,
-    "centerId": 58,
-    "facilityIds": [
-      664
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/hip-hop/623636",
-    "description": "Calling all boys and girls! Let's move and groove! This non-stop action-packed class includes hip hop, basic breakdancing, and dance games that will have your dancer moving to the beats. Through the season we will work on a choreographed dance. Get ready to cheer with gusto! Please bring a filled water bottle each day. For more information, visit www.KirbySnellDance.com.",
-    "instructors": [
-      "Endorphin Rush Dance"
-    ],
-    "priceText": "$110.50",
-    "free": false,
-    "ageMin": 6,
-    "ageMax": 10,
-    "ageText": "Age at least 6 yrs but less than 10 yrs",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-12",
-    "lastDate": "2026-12-05",
-    "prices": [
-      {
-        "price": "$110.50",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access Discount: for Customer"
-      }
-    ]
-  },
-  {
     "id": 623641,
     "title": "MP Sports - Basketball",
     "calendarId": 10,
@@ -9799,9 +9728,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "15 openings remaining",
-    "availability": "open",
-    "spaces": 15,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -9863,9 +9792,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06",
     "prices": [
@@ -12260,9 +12188,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 4w",
-    "openings": "3 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 1,
     "firstDate": "2026-12-21",
     "lastDate": "2026-12-24",
     "prices": [
@@ -12436,9 +12364,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "24 openings remaining",
-    "availability": "open",
-    "spaces": 24,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -12500,9 +12428,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 20,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -12547,29 +12475,6 @@
         "description": "Leisure Access - CCA: for Customer"
       }
     ]
-  },
-  {
-    "id": 624507,
-    "title": "Group Fitness - FUNctional Fitness",
-    "calendarId": 56,
-    "centerId": 35,
-    "facilityIds": [
-      313
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/group-fitness---functional-fitness/624507",
-    "description": "All Levels Welcome. This low impact class focuses on strength and control in order to expand upon usable ranges of motion, articular resilience (i.e. load-bearing capacity), overall joint health and focuses on improving mobility.<br />Adding these principles into your fitness routine can be a huge game-changer for your flexibility &amp; mobility!<p><i>This is a DROP-IN CLASS ONLY and will show as \"Activity is Full\" on-line. Class participation is limited to 25 drop-in participants based on a first come first served basis.</i></p><i><br /></i><i>Drop-in fees: Adult $5.53 Youth/Seniors $4.15<br /></i><i><br /></i><b>Group Fitness Drop-in Policy</b>Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on first come, first served.",
-    "instructors": [
-      "Keiko Murakami"
-    ],
-    "priceText": "$5.53",
-    "free": false,
-    "ageMin": 13,
-    "ageMax": 0,
-    "ageText": "13 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-16",
-    "lastDate": "2026-12-02"
   },
   {
     "id": 624516,
@@ -13766,9 +13671,9 @@
     "ageMin": 5,
     "ageMax": 8,
     "ageText": "Age at least 5 yrs but less than 8y 11m 3w",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2026-12-21",
     "lastDate": "2026-12-24",
     "prices": [
@@ -13800,9 +13705,9 @@
     "ageMin": 8,
     "ageMax": 13,
     "ageText": "Age at least 8 yrs but less than 13y 11m 3w",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2026-12-21",
     "lastDate": "2026-12-24",
     "prices": [
@@ -14197,9 +14102,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06"
   },
@@ -14275,9 +14179,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06"
   },
@@ -14319,9 +14222,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06"
   },
@@ -14363,9 +14265,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06"
   },
@@ -14407,9 +14308,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06"
   },
@@ -14451,9 +14351,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06"
   },
@@ -15041,138 +14940,6 @@
     "prices": [
       {
         "price": "$4.50",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 625178,
-    "title": "Strikewell Youth Boxing Level 1",
-    "calendarId": 56,
-    "centerId": 35,
-    "facilityIds": [
-      309
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/strikewell-youth-boxing-level-1/625178",
-    "description": "Space Permitting – Drop-in $25No class Oct 12<br />Level 1 introduces students to the fundamentals of boxing including proper stance, footwork, basic punches, and defensive movements while emphasizing boxing-specific conditioning workouts that build strength, endurance, and confidence. This non-contact class is led by a Boxing Canada certified coach and blends skill development with fun, high-energy drills designed to improve coordination, focus, and overall fitness.<i><br /></i>Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor.",
-    "instructors": [
-      "Strikewell Boxing"
-    ],
-    "priceText": "$200.00",
-    "free": false,
-    "ageMin": 13,
-    "ageMax": 18,
-    "ageText": "Age at least 13 yrs but less than 18 yrs",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-21",
-    "lastDate": "2026-11-30",
-    "prices": [
-      {
-        "price": "$200.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 625179,
-    "title": "Strikewell Youth Boxing Level 2",
-    "calendarId": 56,
-    "centerId": 35,
-    "facilityIds": [
-      309
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/strikewell-youth-boxing-level-2/625179",
-    "description": "Space Permitting – Drop-in $25No class Oct 12<br />Level 2 is for students who have completed Level 1 and are ready to take their training further. This non-contact program focuses on refining technique, learning advanced combinations, and developing mental fortitude and life skills such as focus, perseverance, and discipline. Students grow both in and out of the gym in a positive, supportive environment.<i><br /></i>Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor.",
-    "instructors": [
-      "Strikewell Boxing"
-    ],
-    "priceText": "$200.00",
-    "free": false,
-    "ageMin": 13,
-    "ageMax": 18,
-    "ageText": "Age at least 13 yrs but less than 18 yrs",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-21",
-    "lastDate": "2026-11-30",
-    "prices": [
-      {
-        "price": "$200.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 625183,
-    "title": "Strikewell Adult Boxing Level 1 - Set 2",
-    "calendarId": 56,
-    "centerId": 35,
-    "facilityIds": [
-      309
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/strikewell-adult-boxing-level-1---set-2/625183",
-    "description": "Space Permitting – Drop-in $25<br />Level 1 introduces the fundamentals including proper stance, footwork, basic punches, and defensive movements while incorporating boxing-specific conditioning to improve overall fitness and confidence. This non-contact class is led by a Boxing Canada certified coach and focuses on building coordination, balance, and foundational boxing skills in a supportive environment suitable for all fitness levels.<br />Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor.",
-    "instructors": [
-      "Strikewell Boxing"
-    ],
-    "priceText": "$100.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-02",
-    "lastDate": "2026-11-30",
-    "prices": [
-      {
-        "price": "$100.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 625185,
-    "title": "Strikewell Adult Boxing Level 2 - Set 2",
-    "calendarId": 56,
-    "centerId": 35,
-    "facilityIds": [
-      309
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/strikewell-adult-boxing-level-2---set-2/625185",
-    "description": "Space Permitting – Drop-in $25<br />Level 2 is designed for participants who have completed Level 1 or have prior boxing experience. This program focuses on refining technique, executing advanced punch combinations, improving movement, and enhancing endurance through challenging drills, partner work, and controlled skill application.<i><br /></i>Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor.",
-    "instructors": [
-      "Strikewell Boxing"
-    ],
-    "priceText": "$100.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-11-02",
-    "lastDate": "2026-11-30",
-    "prices": [
-      {
-        "price": "$100.00",
         "description": "Standard charge"
       },
       {
@@ -17171,7 +16938,7 @@
     "availability": "open",
     "spaces": 19,
     "firstDate": "2026-12-01",
-    "lastDate": "2026-12-19",
+    "lastDate": "2026-12-29",
     "prices": [
       {
         "price": "$100.00",
@@ -17205,7 +16972,7 @@
     "availability": "open",
     "spaces": 19,
     "firstDate": "2026-12-01",
-    "lastDate": "2026-12-19",
+    "lastDate": "2026-12-29",
     "prices": [
       {
         "price": "$100.00",
@@ -17214,40 +16981,6 @@
       {
         "price": "50.00%",
         "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 625415,
-    "title": "Prenatal Yoga",
-    "calendarId": 6,
-    "centerId": 55,
-    "facilityIds": [
-      653
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/prenatal-yoga/625415",
-    "description": "<p>Come and join other moms to be! In this weekly prenatal yoga class you will connect with your baby and soothe your body, mind and spirit! This gentle yoga practice is suitable for all trimesters of pregnancy, offering safe yoga asana, intuitive movement and breath work + meditation techniques to prepare for labour and for a more conscious birthing experience. Laura is a mother of two, a Certified Prenatal Yoga Teacher and a Certified Prenatal Fitness Instructor Specialist. Physician’s/midwife's approval is recommended to participate in this class. Drop-in: $18 + tax.</p>",
-    "instructors": [
-      "Laura Arroyo"
-    ],
-    "priceText": "$32.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "12 openings remaining",
-    "availability": "open",
-    "spaces": 12,
-    "firstDate": "2026-12-03",
-    "lastDate": "2026-12-10",
-    "prices": [
-      {
-        "price": "$32.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - PB - Taxable: for Customer"
       }
     ]
   },
@@ -17273,7 +17006,7 @@
     "availability": "open",
     "spaces": 18,
     "firstDate": "2026-12-01",
-    "lastDate": "2026-12-19",
+    "lastDate": "2026-12-29",
     "prices": [
       {
         "price": "$100.00",
@@ -17341,7 +17074,7 @@
     "availability": "open",
     "spaces": 19,
     "firstDate": "2026-12-01",
-    "lastDate": "2026-12-19",
+    "lastDate": "2026-12-29",
     "prices": [
       {
         "price": "$100.00",
@@ -17375,7 +17108,7 @@
     "availability": "open",
     "spaces": 18,
     "firstDate": "2026-12-01",
-    "lastDate": "2026-12-19",
+    "lastDate": "2026-12-29",
     "prices": [
       {
         "price": "$125.00",
@@ -18548,52 +18281,6 @@
     "lastDate": "2026-12-16"
   },
   {
-    "id": 625727,
-    "title": "Group Fitness - BoxerFit",
-    "calendarId": 56,
-    "centerId": 35,
-    "facilityIds": [
-      309
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/group-fitness---boxerfit/625727",
-    "description": "<p>All levels: A high-energy boxing fitness class that combines real boxing technique, conditioning, and full-body workouts for all fitness levels. Build strength, endurance, coordination, and confidence through dynamic drills, bag work, and functional training in a motivating, supportive environment</p><br /><i>This is a DROP-IN CLASS ONLY and will show as \"Activity is Full\" on-line. Class participation is limited to 25 drop-in participants based on a first come first served basis.</i><i><br /></i><br /><i>Drop-in fees: Adult $5.53 Youth/Seniors $4.15<br /></i><i><br /></i><b>Group Fitness Drop-in Policy</b>Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on first come, first served.",
-    "instructors": [
-      "Strikewell Boxing"
-    ],
-    "priceText": "$5.53",
-    "free": false,
-    "ageMin": 13,
-    "ageMax": 0,
-    "ageText": "13 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-08",
-    "lastDate": "2026-12-01"
-  },
-  {
-    "id": 625728,
-    "title": "Group Fitness - BoxerFit",
-    "calendarId": 56,
-    "centerId": 35,
-    "facilityIds": [
-      309
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/group-fitness---boxerfit/625728",
-    "description": "<p>All levels: A high-energy boxing fitness class that combines real boxing technique, conditioning, and full-body workouts for all fitness levels. Build strength, endurance, coordination, and confidence through dynamic drills, bag work, and functional training in a motivating, supportive environment</p><br /><i>This is a DROP-IN CLASS ONLY and will show as \"Activity is Full\" on-line. Class participation is limited to 25 drop-in participants based on a first come first served basis.</i><i><br /></i><br /><i>Drop-in fees: Adult $5.53 Youth/Seniors $4.15<br /></i><i><br /></i><b>Group Fitness Drop-in Policy</b>Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on first come, first served.",
-    "instructors": [
-      "Strikewell Boxing"
-    ],
-    "priceText": "$5.53",
-    "free": false,
-    "ageMin": 13,
-    "ageMax": 0,
-    "ageText": "13 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-10",
-    "lastDate": "2026-12-03"
-  },
-  {
     "id": 625749,
     "title": "Shotokan Karate",
     "calendarId": 14,
@@ -19686,9 +19373,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06",
     "prices": [
@@ -20228,9 +19914,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "6 openings remaining",
-    "availability": "open",
-    "spaces": 6,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-27",
     "lastDate": "2026-12-06",
     "prices": [
@@ -20365,9 +20050,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06",
     "prices": [
@@ -24330,9 +24014,8 @@
     "ageMin": 6,
     "ageMax": 15,
     "ageText": "Age at least 6 yrs but less than 15y 11m 3w",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -24364,9 +24047,8 @@
     "ageMin": 6,
     "ageMax": 15,
     "ageText": "Age at least 6 yrs but less than 15y 11m 3w",
-    "openings": "6 openings remaining",
-    "availability": "open",
-    "spaces": 6,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -24398,9 +24080,8 @@
     "ageMin": 6,
     "ageMax": 15,
     "ageText": "Age at least 6 yrs but less than 15y 11m 3w",
-    "openings": "7 openings remaining",
-    "availability": "open",
-    "spaces": 7,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -24432,9 +24113,8 @@
     "ageMin": 6,
     "ageMax": 15,
     "ageText": "Age at least 6 yrs but less than 15y 11m 3w",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -24466,9 +24146,8 @@
     "ageMin": 6,
     "ageMax": 18,
     "ageText": "Age at least 6 yrs but less than 18y 11m 3w",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -24504,7 +24183,7 @@
     "availability": "full",
     "spaces": 0,
     "firstDate": "2026-09-09",
-    "lastDate": "2026-12-20"
+    "lastDate": "2026-12-09"
   },
   {
     "id": 627031,
@@ -25116,9 +24795,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "28 openings remaining",
-    "availability": "open",
-    "spaces": 28,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09"
   },
@@ -25160,9 +24839,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06"
   },
@@ -25260,9 +24938,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06"
   },
@@ -25326,9 +25003,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "5 openings remaining",
-    "availability": "open",
-    "spaces": 5,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07"
   },
@@ -25474,9 +25151,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2026-11-18",
     "lastDate": "2026-12-16",
     "prices": [
@@ -27464,9 +27141,8 @@
     "ageMin": 6,
     "ageMax": 9,
     "ageText": "Age at least 6 yrs but less than 9y 11m 4w",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -27498,9 +27174,8 @@
     "ageMin": 9,
     "ageMax": 15,
     "ageText": "Age at least 9 yrs but less than 15y 11m 4w",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -28722,9 +28397,9 @@
     "ageMin": 50,
     "ageMax": 0,
     "ageText": "50 yrs +",
-    "openings": "49 openings remaining",
+    "openings": "47 openings remaining",
     "availability": "open",
-    "spaces": 49,
+    "spaces": 47,
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-13",
     "prices": [
@@ -29779,9 +29454,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2026-12-20",
     "lastDate": "2026-12-20",
     "prices": [
@@ -33048,9 +32723,9 @@
     "ageMin": 10,
     "ageMax": 13,
     "ageText": "Age at least 10 yrs but less than 13y 11m",
-    "openings": "3 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 2,
     "firstDate": "2026-09-18",
     "lastDate": "2026-12-11"
   },
@@ -33372,9 +33047,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2026-12-29",
     "lastDate": "2026-12-31",
     "prices": [
@@ -33844,39 +33519,6 @@
     "lastDate": "2026-12-11"
   },
   {
-    "id": 629629,
-    "title": "Axe Capoeira Minis - December",
-    "calendarId": 56,
-    "centerId": 41,
-    "facilityIds": [
-      609
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/axe-capoeira-minis---december/629629",
-    "description": "These are ongoing classes where anyone can join, no previous experience necessary. It covers all aspects of Capoeira; martial-arts, dance, acrobatics, music, culture, language, and more. It focuses on developing the student's coordination, balance, strength, rhythm, and flexibility. Drop in $20 as space allows. <br>",
-    "instructors": [
-      "Amanda Torres"
-    ],
-    "priceText": "$75.00",
-    "free": false,
-    "ageMin": 6,
-    "ageMax": 13,
-    "ageText": "Age at least 6 yrs but less than 13y 11m",
-    "openings": "Cancelled",
-    "availability": "cancelled",
-    "firstDate": "2026-12-01",
-    "lastDate": "2026-12-18",
-    "prices": [
-      {
-        "price": "$75.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access - CCA: for Customer"
-      }
-    ]
-  },
-  {
     "id": 629630,
     "title": "Junior Achievement BC",
     "calendarId": 43,
@@ -34216,7 +33858,7 @@
       582
     ],
     "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/calisthenics-conditioning/629765",
-    "description": "In this class you will use your body weight for functional strength training, cardiovascular endurance, balance, core stability in a variety of work to rest intervals and end with a relaxing cool down stretch. Drop-in $8.50. No class Sept 30th, Oct 7th, Nov 11th",
+    "description": "In this class you will use your body weight for functional strength training, cardiovascular endurance, balance, core stability in a variety of work to rest intervals and end with a relaxing cool down stretch. Drop-in $8.50.",
     "instructors": [
       "Bonnie Kramer"
     ],
@@ -34228,8 +33870,8 @@
     "openings": "40 openings remaining",
     "availability": "open",
     "spaces": 40,
-    "firstDate": "2026-09-16",
-    "lastDate": "2026-12-23",
+    "firstDate": "2027-01-06",
+    "lastDate": "2027-03-31",
     "prices": [
       {
         "price": "$8.10",
@@ -34393,9 +34035,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "6 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 4,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08"
   },
@@ -34437,9 +34079,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 20,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10"
   },
@@ -34579,9 +34221,9 @@
     "ageMin": 0,
     "ageMax": 5,
     "ageText": "Age less than 5y 11m",
-    "openings": "27 openings remaining",
+    "openings": "26 openings remaining",
     "availability": "open",
-    "spaces": 27,
+    "spaces": 26,
     "firstDate": "2026-09-09",
     "lastDate": "2026-12-16"
   },
@@ -34805,9 +34447,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2026-11-30",
     "lastDate": "2026-12-18",
     "prices": [
@@ -35081,9 +34723,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 12,
     "firstDate": "2026-12-13",
     "lastDate": "2026-12-13"
   },
@@ -37975,9 +37617,8 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "22 openings remaining",
-    "availability": "open",
-    "spaces": 22,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-11-08",
     "lastDate": "2026-12-06",
     "prices": [
@@ -39185,9 +38826,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m",
-    "openings": "7 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 5,
     "firstDate": "2026-12-29",
     "lastDate": "2026-12-31",
     "prices": [
@@ -39528,9 +39169,9 @@
     "ageMin": 50,
     "ageMax": 0,
     "ageText": "50 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "1 opening remaining",
+    "availability": "open",
+    "spaces": 1,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07"
   },
@@ -40336,9 +39977,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -40368,9 +40008,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -41232,9 +40871,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "1 opening remaining",
+    "availability": "open",
+    "spaces": 1,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -41300,9 +40939,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -41732,9 +41371,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 6,
     "firstDate": "2026-09-08",
     "lastDate": "2026-12-15",
     "prices": [
@@ -41927,9 +41566,8 @@
     "ageMin": 7,
     "ageMax": 0,
     "ageText": "7 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-12-06",
     "prices": [
@@ -42867,9 +42505,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2026-12-29",
     "lastDate": "2026-12-31",
     "prices": [
@@ -45258,40 +44896,6 @@
     ]
   },
   {
-    "id": 632472,
-    "title": "Mat Pilates",
-    "calendarId": 56,
-    "centerId": 7,
-    "facilityIds": [
-      26
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/mat-pilates/632472",
-    "description": "This intermediate-level, physically challenging class offers a series of classical Pilates exercises guided by breath and clear cueing to strengthen your core and whole body. Improve posture, flexibility, and coordination for greater ease in daily movement. Class begins with 25 minutes of foam rolling for myofascial release. Participants are expected to be comfortable with floor-based movement, core engagement, and working at a continuous moderate pace. Please arrive at least 5 minutes early to set up your mat and equipment. Class starts promptly at 11:00 AM. This class requires completion of the PAR-Q+ health screening at eparmedx.com and a signed waiver prior to participation. These help identify whether medical clearance or an alternative class is recommended. Drop-in $12. No session Sep 20.",
-    "instructors": [
-      "Jill Stoness"
-    ],
-    "priceText": "$130.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "13 openings remaining",
-    "availability": "open",
-    "spaces": 13,
-    "firstDate": "2026-09-06",
-    "lastDate": "2026-12-06",
-    "prices": [
-      {
-        "price": "$130.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access Discount: for Customer"
-      }
-    ]
-  },
-  {
     "id": 632473,
     "title": "Pilates Yoga Fusion",
     "calendarId": 56,
@@ -45309,9 +44913,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 2,
+    "spaces": 1,
     "firstDate": "2026-09-08",
     "lastDate": "2026-12-08",
     "prices": [
@@ -46360,9 +45964,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2026-09-06",
     "lastDate": "2026-12-20",
     "prices": [
@@ -46627,72 +46231,6 @@
       {
         "price": "50.00%",
         "description": "Leisure Access Discount: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 632731,
-    "title": "UBC Changing Aging",
-    "calendarId": 56,
-    "centerId": 40,
-    "facilityIds": [
-      454
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/ubc-changing-aging/632731",
-    "description": "This renowned, evidence-based exercise program is delivered by specially trained Kinesiology UBC BodyWorks certified trainers. It focuses on strength, mobility, and cardiovascular health through muscle and bone-strengthening exercises followed by intervals of aerobic exercise. <br />How to Register?<br />- Submit an online Get Active Questionnaire [https://kin.educ.ubc.ca/bodyworks-gaq] or visit/call the UBC Osborne Registration Office at 604-822-0207- We will contact you with instructions on next steps- A fitness assessment will be required prior to joining the program<br />Contact the Bodyworks office at 604.822.0207 or body.works@ubc.ca for more information.<br />No class Sept 30, Oct 12, Nov 11",
-    "instructors": [
-      "UBC School Of Kinesiology"
-    ],
-    "priceText": "$357.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-14",
-    "lastDate": "2026-12-02",
-    "prices": [
-      {
-        "price": "$357.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access: for Customer"
-      }
-    ]
-  },
-  {
-    "id": 632732,
-    "title": "UBC Changing Aging",
-    "calendarId": 56,
-    "centerId": 40,
-    "facilityIds": [
-      454
-    ],
-    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/ubc-changing-aging/632732",
-    "description": "This renowned, evidence-based exercise program is delivered by specially trained Kinesiology UBC BodyWorks certified trainers. It focuses on strength, mobility, and cardiovascular health through muscle and bone-strengthening exercises followed by intervals of aerobic exercise. <br />How to Register?<br />- Submit an online Get Active Questionnaire [https://kin.educ.ubc.ca/bodyworks-gaq] or visit/call the UBC Osborne Registration Office at 604-822-0207- We will contact you with instructions on next steps- A fitness assessment will be required prior to joining the program<br />Contact the Bodyworks office at 604.822.0207 or body.works@ubc.ca for more information.<br />No class Sept 16, Sept 30, Oct 12, Oct 21, Nov 11, Nov 18, Dec 9",
-    "instructors": [
-      "UBC School Of Kinesiology"
-    ],
-    "priceText": "$289.00",
-    "free": false,
-    "ageMin": 19,
-    "ageMax": 0,
-    "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
-    "firstDate": "2026-09-14",
-    "lastDate": "2026-12-02",
-    "prices": [
-      {
-        "price": "$289.00",
-        "description": "Standard charge"
-      },
-      {
-        "price": "50.00%",
-        "description": "Leisure Access: for Customer"
       }
     ]
   },
@@ -47238,9 +46776,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-11-26",
     "lastDate": "2026-12-24",
     "prices": [
@@ -49692,9 +49230,9 @@
     "ageMin": 55,
     "ageMax": 99,
     "ageText": "Age at least 55 yrs but less than 99y 11m",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07",
     "prices": [
@@ -49824,9 +49362,8 @@
     "ageMin": 7,
     "ageMax": 0,
     "ageText": "7 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-12-06",
     "prices": [
@@ -49978,9 +49515,9 @@
     "ageMin": 4,
     "ageMax": 10,
     "ageText": "Age at least 4 yrs but less than 10 yrs",
-    "openings": "11 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 9,
     "firstDate": "2026-12-20",
     "lastDate": "2026-12-20"
   },
@@ -50401,9 +49938,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "13 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 8,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08",
     "prices": [
@@ -50667,9 +50204,8 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06",
     "prices": [
@@ -50785,9 +50321,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "17 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 17,
+    "spaces": 12,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07",
     "prices": [
@@ -51553,9 +51089,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m 3w",
-    "openings": "5 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 3,
     "firstDate": "2026-12-29",
     "lastDate": "2026-12-31",
     "prices": [
@@ -51587,9 +51123,9 @@
     "ageMin": 7,
     "ageMax": 10,
     "ageText": "Age at least 7 yrs but less than 10y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2026-12-29",
     "lastDate": "2026-12-31",
     "prices": [
@@ -53037,9 +52573,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "17 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 17,
+    "spaces": 10,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07",
     "prices": [
@@ -53407,9 +52943,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08"
   },
@@ -53455,9 +52991,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "2 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 2,
+    "spaces": 1,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08"
   },
@@ -53503,9 +53039,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "20 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 14,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08"
   },
@@ -53551,9 +53087,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "19 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 13,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -54043,9 +53579,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 20,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -54135,9 +53671,9 @@
     "ageMin": 8,
     "ageMax": 99,
     "ageText": "Age at least 8 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 21,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -54519,9 +54055,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "1 opening remaining",
+    "availability": "open",
+    "spaces": 1,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07"
   },
@@ -54543,9 +54079,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-14",
     "lastDate": "2026-12-14"
   },
@@ -54625,9 +54161,9 @@
     "ageMin": 40,
     "ageMax": 0,
     "ageText": "40 yrs +",
-    "openings": "5 openings remaining",
-    "availability": "open",
-    "spaces": 5,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -54741,9 +54277,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 17,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -54957,9 +54493,8 @@
     "ageMin": 7,
     "ageMax": 0,
     "ageText": "7 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-12-06",
     "prices": [
@@ -54991,9 +54526,8 @@
     "ageMin": 7,
     "ageMax": 0,
     "ageText": "7 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-12-06",
     "prices": [
@@ -55025,9 +54559,8 @@
     "ageMin": 7,
     "ageMax": 0,
     "ageText": "7 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-12-06",
     "prices": [
@@ -55059,9 +54592,8 @@
     "ageMin": 7,
     "ageMax": 0,
     "ageText": "7 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-12-06",
     "prices": [
@@ -55093,9 +54625,8 @@
     "ageMin": 7,
     "ageMax": 0,
     "ageText": "7 yrs +",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-12-06",
     "prices": [
@@ -55127,9 +54658,8 @@
     "ageMin": 7,
     "ageMax": 0,
     "ageText": "7 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-20",
     "lastDate": "2026-12-06",
     "prices": [
@@ -55161,9 +54691,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "20 openings remaining",
-    "availability": "open",
-    "spaces": 20,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -55297,9 +54827,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10"
   },
@@ -55583,9 +55113,9 @@
     "ageMin": 40,
     "ageMax": 99,
     "ageText": "Age at least 40 yrs but less than 99 yrs",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07",
     "prices": [
@@ -55723,9 +55253,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "13 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 9,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07",
     "prices": [
@@ -56037,9 +55567,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 18,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -56221,9 +55751,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 21,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -56473,9 +56003,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 9,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07",
     "prices": [
@@ -57471,9 +57001,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -57547,9 +57077,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 19,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -57623,9 +57153,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 19,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -57865,9 +57395,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 3,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07",
     "prices": [
@@ -57939,9 +57469,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 8,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08",
     "prices": [
@@ -58015,9 +57545,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 12,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -58091,9 +57621,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -58417,9 +57947,8 @@
     "ageMin": 3,
     "ageMax": 6,
     "ageText": "Age at least 3 yrs but less than 6y 11m 4w",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -58665,9 +58194,8 @@
     "ageMin": 7,
     "ageMax": 9,
     "ageText": "Age at least 7 yrs but less than 9y 11m 4w",
-    "openings": "17 openings remaining",
-    "availability": "open",
-    "spaces": 17,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-09-13",
     "lastDate": "2026-12-06",
     "prices": [
@@ -59199,9 +58727,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "9 openings remaining",
-    "availability": "open",
-    "spaces": 9,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08",
     "prices": [
@@ -59397,9 +58925,9 @@
     "ageMin": 8,
     "ageMax": 99,
     "ageText": "Age at least 8 yrs but less than 99 yrs",
-    "openings": "20 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 17,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08",
     "prices": [
@@ -59513,9 +59041,9 @@
     "ageMin": 8,
     "ageMax": 99,
     "ageText": "Age at least 8 yrs but less than 99 yrs",
-    "openings": "21 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 21,
+    "spaces": 13,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09",
     "prices": [
@@ -60082,9 +59610,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 2,
+    "spaces": 1,
     "firstDate": "2026-12-17",
     "lastDate": "2026-12-17"
   },
@@ -60150,9 +59678,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07"
   },
@@ -60492,9 +60020,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-08",
     "prices": [
@@ -60736,9 +60264,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 13,
     "firstDate": "2027-01-11",
     "lastDate": "2027-02-01",
     "prices": [
@@ -60838,9 +60366,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-12",
     "prices": [
@@ -60906,9 +60434,9 @@
     "ageMin": 50,
     "ageMax": 0,
     "ageText": "50 yrs +",
-    "openings": "17 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 17,
+    "spaces": 15,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-08",
     "prices": [
@@ -60940,9 +60468,9 @@
     "ageMin": 8,
     "ageMax": 13,
     "ageText": "Age at least 8 yrs but less than 13y 11m 4w",
-    "openings": "14 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 13,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-14",
     "prices": [
@@ -61418,9 +60946,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-04",
     "lastDate": "2027-01-11",
     "prices": [
@@ -61452,9 +60980,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-17",
     "prices": [
@@ -62305,9 +61833,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "4 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 3,
     "firstDate": "2027-01-26",
     "lastDate": "2027-03-02",
     "prices": [
@@ -62555,9 +62083,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "29 openings remaining",
+    "openings": "27 openings remaining",
     "availability": "open",
-    "spaces": 29,
+    "spaces": 27,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -63074,9 +62602,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "22 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 14,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10",
     "prices": [
@@ -63166,9 +62694,9 @@
     "ageMin": 19,
     "ageMax": 99,
     "ageText": "Age at least 19 yrs but less than 99 yrs",
-    "openings": "20 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 7,
     "firstDate": "2026-12-10",
     "lastDate": "2026-12-10"
   },
@@ -63440,9 +62968,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "6 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 5,
     "firstDate": "2027-01-12",
     "lastDate": "2027-02-23",
     "prices": [
@@ -63853,9 +63381,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "13 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 12,
     "firstDate": "2027-01-06",
     "lastDate": "2027-01-06",
     "prices": [
@@ -65279,9 +64807,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "13 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 12,
     "firstDate": "2027-01-05",
     "lastDate": "2027-02-23",
     "prices": [
@@ -65525,9 +65053,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-06",
     "lastDate": "2027-04-21",
     "prices": [
@@ -66045,9 +65573,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-04",
     "lastDate": "2027-04-19",
     "prices": [
@@ -66333,9 +65861,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 8,
     "firstDate": "2027-01-05",
     "lastDate": "2027-02-09",
     "prices": [
@@ -66409,9 +65937,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "2 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 2,
+    "spaces": 1,
     "firstDate": "2027-01-18",
     "lastDate": "2027-03-10",
     "prices": [
@@ -66451,9 +65979,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "32 openings remaining",
+    "openings": "31 openings remaining",
     "availability": "open",
-    "spaces": 32,
+    "spaces": 31,
     "firstDate": "2027-01-06",
     "lastDate": "2027-01-27",
     "prices": [
@@ -66493,9 +66021,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "32 openings remaining",
+    "openings": "31 openings remaining",
     "availability": "open",
-    "spaces": 32,
+    "spaces": 31,
     "firstDate": "2027-01-25",
     "lastDate": "2027-02-22",
     "prices": [
@@ -66535,9 +66063,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "32 openings remaining",
+    "openings": "31 openings remaining",
     "availability": "open",
-    "spaces": 32,
+    "spaces": 31,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-31",
     "prices": [
@@ -66754,9 +66282,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "30 openings remaining",
+    "openings": "27 openings remaining",
     "availability": "open",
-    "spaces": 30,
+    "spaces": 27,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-30",
     "prices": [
@@ -67410,9 +66938,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2026-12-11",
     "lastDate": "2026-12-11"
   },
@@ -67432,9 +66960,8 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "5 openings remaining",
-    "availability": "open",
-    "spaces": 5,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2026-12-06",
     "lastDate": "2026-12-06"
   },
@@ -70170,9 +69697,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 23,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-19",
     "prices": [
@@ -70320,9 +69847,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "5 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 2,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-16",
     "prices": [
@@ -70430,9 +69957,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "16 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 14,
     "firstDate": "2027-01-13",
     "lastDate": "2027-03-24"
   },
@@ -70587,9 +70114,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-31",
     "prices": [
@@ -70933,9 +70460,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "22 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 21,
     "firstDate": "2027-01-10",
     "lastDate": "2027-02-21",
     "prices": [
@@ -73651,9 +73178,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "13 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 12,
     "firstDate": "2027-01-11",
     "lastDate": "2027-02-08",
     "prices": [
@@ -73686,9 +73213,9 @@
     "ageMin": 5,
     "ageMax": 7,
     "ageText": "Age at least 5 yrs but less than 7y 11m",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-20",
     "prices": [
@@ -73755,9 +73282,9 @@
     "ageMin": 7,
     "ageMax": 12,
     "ageText": "Age at least 7 yrs but less than 12y 11m",
-    "openings": "13 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 12,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-20",
     "prices": [
@@ -74389,9 +73916,9 @@
     "ageMin": 7,
     "ageMax": 10,
     "ageText": "Age at least 7y 10m but less than 10y 11m",
-    "openings": "11 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 9,
     "firstDate": "2027-01-03",
     "lastDate": "2027-03-07",
     "prices": [
@@ -74491,9 +74018,9 @@
     "ageMin": 0,
     "ageMax": 1,
     "ageText": "Age at least 2m but less than 1y 6m 4w",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-18",
     "lastDate": "2027-03-08",
     "prices": [
@@ -74797,9 +74324,9 @@
     "ageMin": 2,
     "ageMax": 4,
     "ageText": "Age at least 2 yrs but less than 4y 11m 4w",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-14",
     "lastDate": "2027-03-11",
     "prices": [
@@ -75375,9 +74902,9 @@
     "ageMin": 18,
     "ageMax": 99,
     "ageText": "Age at least 18 yrs but less than 99 yrs",
-    "openings": "13 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 12,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-31",
     "prices": [
@@ -75783,9 +75310,9 @@
     "ageMin": 5,
     "ageMax": 10,
     "ageText": "Age at least 5y 9m but less than 10 yrs",
-    "openings": "16 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 12,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-21",
     "prices": [
@@ -77380,9 +76907,9 @@
     "ageMin": 13,
     "ageMax": 18,
     "ageText": "Age at least 13 yrs but less than 18 yrs",
-    "openings": "13 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 12,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-22",
     "prices": [
@@ -77887,9 +77414,9 @@
     "ageMin": 0,
     "ageMax": 3,
     "ageText": "Age at least 6m but less than 3y 11m 3w",
-    "openings": "14 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 13,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-20",
     "prices": [
@@ -78023,9 +77550,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-27",
     "prices": [
@@ -78264,9 +77791,9 @@
     "ageMin": 3,
     "ageMax": 6,
     "ageText": "Age at least 3 yrs but less than 6y 11m 3w",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-16",
     "lastDate": "2027-03-06",
     "prices": [
@@ -78298,9 +77825,9 @@
     "ageMin": 5,
     "ageMax": 8,
     "ageText": "Age at least 5 yrs but less than 8y 11m 3w",
-    "openings": "10 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 7,
     "firstDate": "2027-01-16",
     "lastDate": "2027-03-06",
     "prices": [
@@ -78565,9 +78092,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 19,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-22",
     "prices": [
@@ -78791,9 +78318,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 18,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-25",
     "prices": [
@@ -78951,9 +78478,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "4 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 3,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-30",
     "prices": [
@@ -79685,9 +79212,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-22",
     "prices": [
@@ -79720,9 +79247,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-25",
     "prices": [
@@ -80486,9 +80013,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "1 opening remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 1,
+    "spaces": 3,
     "firstDate": "2027-01-14",
     "lastDate": "2027-02-11",
     "prices": [
@@ -80690,9 +80217,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-06",
     "lastDate": "2027-01-06",
     "prices": [
@@ -81116,9 +80643,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3y 6m but less than 5y 11m 4w",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-16",
     "lastDate": "2027-03-13",
     "prices": [
@@ -81184,9 +80711,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4y 6m but less than 6y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-19",
     "lastDate": "2027-03-09",
     "prices": [
@@ -81436,9 +80963,9 @@
     "ageMin": 18,
     "ageMax": 99,
     "ageText": "Age at least 18 yrs but less than 99y 11m 3w",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2027-01-26",
     "lastDate": "2027-03-23",
     "prices": [
@@ -81596,9 +81123,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 3w",
-    "openings": "7 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 6,
     "firstDate": "2027-01-17",
     "lastDate": "2027-03-14",
     "prices": [
@@ -81732,9 +81259,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 12,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-30",
     "prices": [
@@ -82028,9 +81555,9 @@
     "ageMin": 0,
     "ageMax": 0,
     "ageText": "Age at least 7m but less than 10m",
-    "openings": "4 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 3,
     "firstDate": "2027-01-19",
     "lastDate": "2027-02-16",
     "prices": [
@@ -82062,9 +81589,9 @@
     "ageMin": 0,
     "ageMax": 0,
     "ageText": "Age at least 3m but less than 7m",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2027-01-19",
     "lastDate": "2027-02-16",
     "prices": [
@@ -82130,9 +81657,9 @@
     "ageMin": 0,
     "ageMax": 5,
     "ageText": "Age less than 5y 11m 3w",
-    "openings": "6 openings remaining",
-    "availability": "open",
-    "spaces": 6,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-16",
     "lastDate": "2027-03-13",
     "prices": [
@@ -82164,9 +81691,9 @@
     "ageMin": 0,
     "ageMax": 5,
     "ageText": "Age less than 5y 11m 3w",
-    "openings": "10 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 6,
     "firstDate": "2027-01-16",
     "lastDate": "2027-03-13",
     "prices": [
@@ -82198,9 +81725,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3y 5m but less than 5y 11m 3w",
-    "openings": "7 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 3,
     "firstDate": "2027-01-17",
     "lastDate": "2027-03-07",
     "prices": [
@@ -82402,9 +81929,9 @@
     "ageMin": 5,
     "ageMax": 100,
     "ageText": "Age at least 5 yrs but less than 100 yrs",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-31",
     "prices": [
@@ -82470,9 +81997,9 @@
     "ageMin": 5,
     "ageMax": 100,
     "ageText": "Age at least 5 yrs but less than 100 yrs",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-31",
     "prices": [
@@ -82572,9 +82099,9 @@
     "ageMin": 6,
     "ageMax": 13,
     "ageText": "Age at least 6 yrs but less than 13y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 6,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-11",
     "prices": [
@@ -82640,9 +82167,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 3w",
-    "openings": "14 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 13,
     "firstDate": "2027-01-10",
     "lastDate": "2027-02-28",
     "prices": [
@@ -82674,9 +82201,9 @@
     "ageMin": 6,
     "ageMax": 8,
     "ageText": "Age at least 6 yrs but less than 8y 11m 3w",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2027-01-10",
     "lastDate": "2027-02-28",
     "prices": [
@@ -82811,9 +82338,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "7 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 5,
     "firstDate": "2027-01-06",
     "lastDate": "2027-02-03",
     "prices": [
@@ -82947,9 +82474,9 @@
     "ageMin": 0,
     "ageMax": 2,
     "ageText": "Age less than 2 yrs",
-    "openings": "6 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 4,
     "firstDate": "2027-01-13",
     "lastDate": "2027-02-10",
     "prices": [
@@ -82981,9 +82508,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-24",
     "lastDate": "2027-03-21",
     "prices": [
@@ -83015,9 +82542,9 @@
     "ageMin": 7,
     "ageMax": 10,
     "ageText": "Age at least 7 yrs but less than 10y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2027-01-24",
     "lastDate": "2027-03-21",
     "prices": [
@@ -83423,9 +82950,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 3w",
-    "openings": "5 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 3,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-14",
     "prices": [
@@ -83491,9 +83018,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m 3w",
-    "openings": "7 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 6,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-14",
     "prices": [
@@ -83525,9 +83052,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 3w",
-    "openings": "6 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 4,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-14",
     "prices": [
@@ -83559,9 +83086,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m 3w",
-    "openings": "6 openings remaining",
-    "availability": "open",
-    "spaces": 6,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-14",
     "prices": [
@@ -83593,9 +83120,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 3w",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-14",
     "prices": [
@@ -83661,9 +83188,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 3w",
-    "openings": "5 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 1,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-13",
     "prices": [
@@ -83797,9 +83324,9 @@
     "ageMin": 6,
     "ageMax": 8,
     "ageText": "Age at least 6 yrs but less than 8y 11m 3w",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-13",
     "prices": [
@@ -84201,9 +83728,9 @@
     "ageMin": 2,
     "ageMax": 3,
     "ageText": "Age at least 2 yrs but less than 3y 11m 3w",
-    "openings": "11 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 7,
     "firstDate": "2027-01-24",
     "lastDate": "2027-03-21",
     "prices": [
@@ -84235,9 +83762,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3y 6m but less than 5y 11m 3w",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2027-01-24",
     "lastDate": "2027-03-21",
     "prices": [
@@ -84269,9 +83796,9 @@
     "ageMin": 6,
     "ageMax": 8,
     "ageText": "Age at least 6 yrs but less than 8y 11m 3w",
-    "openings": "14 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 13,
     "firstDate": "2027-01-24",
     "lastDate": "2027-03-21",
     "prices": [
@@ -84303,9 +83830,9 @@
     "ageMin": 1,
     "ageMax": 2,
     "ageText": "Age at least 1y 4m but less than 2y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-15",
     "lastDate": "2027-03-12",
     "prices": [
@@ -84337,9 +83864,9 @@
     "ageMin": 2,
     "ageMax": 3,
     "ageText": "Age at least 2 yrs but less than 3y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-15",
     "lastDate": "2027-03-12",
     "prices": [
@@ -84371,9 +83898,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3 yrs but less than 5y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-22",
     "prices": [
@@ -84405,9 +83932,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "11 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 9,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-22",
     "prices": [
@@ -84440,9 +83967,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-31",
     "prices": [
@@ -84475,9 +84002,9 @@
     "ageMin": 9,
     "ageMax": 12,
     "ageText": "Age at least 9 yrs but less than 12y 11m 3w",
-    "openings": "4 openings remaining",
-    "availability": "open",
-    "spaces": 4,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-31",
     "prices": [
@@ -84500,7 +84027,7 @@
       307
     ],
     "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/journey-basketball---beginners-to-intermediate/642779",
-    "description": "Beginner: Recommended age is 9-12 years.This Journey Basketball program tailored for ages 9 to 12 is structured to introduce beginners to the captivating world of basketball. This initiative focuses on building a solid understanding of the game's core principles and mastering fundamental skills. Our dedicated coaches lead interactive sessions filled with engaging drills, small-sided games, and skill-enhancing activities, nurturing each participant's confidence and competence on the court. This program creates a supportive atmosphere where young athletes can thrive while cultivating a passion for basketball.<br /><em>Participants are encouraged to bring their own usable basketball if they have one, but will be provided a basketball for the session if they don't.</em><p>If you have any further inquiries, please contact the Killarney Youth Office at 604-718-8212.</p><p>No class on Statutory holidays </p><br />",
+    "description": "Beginner: Recommended age is 9-12 years.This Journey Basketball program tailored for ages 9 to 12 is structured to introduce beginners to the captivating world of basketball. This initiative focuses on building a solid understanding of the game's core principles and mastering fundamental skills. Our dedicated coaches lead interactive sessions filled with engaging drills, small-sided games, and skill-enhancing activities, nurturing each participant's confidence and competence on the court. This program creates a supportive atmosphere where young athletes can thrive while cultivating a passion for basketball.<br /><em>Participants are encouraged to bring their own usable basketball if they have one, but will be provided a basketball for the session if they don't.</em><p>If you have any further inquiries, please contact the Killarney Youth Office at 604-718-8212.</p><p>No class on Statutory holidays. Also these dates Jan 28th and Feb 4th</p><br />",
     "instructors": [
       "Journey Basketball Association",
       "Britannia 55+ Team"
@@ -84545,9 +84072,9 @@
     "ageMin": 9,
     "ageMax": 13,
     "ageText": "Age at least 9 yrs but less than 13y 11m 3w",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2027-01-12",
     "lastDate": "2027-03-09",
     "prices": [
@@ -84682,9 +84209,9 @@
     "ageMin": 6,
     "ageMax": 13,
     "ageText": "Age at least 6 yrs but less than 13y 11m 4w",
-    "openings": "18 openings remaining",
+    "openings": "16 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 16,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-07",
     "prices": [
@@ -85158,9 +84685,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-08",
     "prices": [
@@ -85192,9 +84719,9 @@
     "ageMin": 6,
     "ageMax": 9,
     "ageText": "Age at least 6 yrs but less than 9y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-08",
     "prices": [
@@ -85226,9 +84753,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-08",
     "prices": [
@@ -85354,9 +84881,9 @@
     "ageMin": 2,
     "ageMax": 3,
     "ageText": "Age at least 2 yrs but less than 3y 11m 3w",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-16",
     "lastDate": "2027-03-13",
     "prices": [
@@ -85412,9 +84939,9 @@
     "ageMin": 3,
     "ageMax": 5,
     "ageText": "Age at least 3y 6m but less than 5y 11m 3w",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-16",
     "lastDate": "2027-03-13",
     "prices": [
@@ -85446,9 +84973,9 @@
     "ageMin": 1,
     "ageMax": 2,
     "ageText": "Age at least 1y 4m but less than 2 yrs",
-    "openings": "7 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 6,
     "firstDate": "2027-01-16",
     "lastDate": "2027-03-13",
     "prices": [
@@ -85616,9 +85143,9 @@
     "ageMin": 1,
     "ageMax": 3,
     "ageText": "Age at least 1y 6m but less than 3y 11m",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2027-01-06",
     "lastDate": "2027-02-10",
     "prices": [
@@ -85718,9 +85245,9 @@
     "ageMin": 8,
     "ageMax": 15,
     "ageText": "Age at least 8 yrs but less than 15y 11m 3w",
-    "openings": "4 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 2,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-21",
     "prices": [
@@ -85787,9 +85314,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "42 openings remaining",
+    "openings": "41 openings remaining",
     "availability": "open",
-    "spaces": 42,
+    "spaces": 41,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-28",
     "prices": [
@@ -85855,9 +85382,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "2 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 2,
+    "spaces": 1,
     "firstDate": "2027-01-04",
     "lastDate": "2027-02-01",
     "prices": [
@@ -85889,9 +85416,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2027-01-08",
     "lastDate": "2027-02-05",
     "prices": [
@@ -85991,9 +85518,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "6 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 4,
     "firstDate": "2027-01-06",
     "lastDate": "2027-02-10",
     "prices": [
@@ -86227,9 +85754,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-25",
     "prices": [
@@ -86259,9 +85786,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 13,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-22",
     "prices": [
@@ -86354,7 +85881,7 @@
     "instructors": [
       "Marcus Aurelio"
     ],
-    "priceText": "$100.00",
+    "priceText": "$50.00",
     "free": false,
     "ageMin": 2,
     "ageMax": 4,
@@ -86366,7 +85893,7 @@
     "lastDate": "2027-01-30",
     "prices": [
       {
-        "price": "$100.00",
+        "price": "$50.00",
         "description": "Standard charge"
       },
       {
@@ -86388,7 +85915,7 @@
     "instructors": [
       "Marcus Aurelio"
     ],
-    "priceText": "$100.00",
+    "priceText": "$50.00",
     "free": false,
     "ageMin": 5,
     "ageMax": 7,
@@ -86400,7 +85927,7 @@
     "lastDate": "2027-01-30",
     "prices": [
       {
-        "price": "$100.00",
+        "price": "$50.00",
         "description": "Standard charge"
       },
       {
@@ -86422,7 +85949,7 @@
     "instructors": [
       "Marcus Aurelio"
     ],
-    "priceText": "$100.00",
+    "priceText": "$50.00",
     "free": false,
     "ageMin": 8,
     "ageMax": 17,
@@ -86434,7 +85961,7 @@
     "lastDate": "2027-01-30",
     "prices": [
       {
-        "price": "$100.00",
+        "price": "$50.00",
         "description": "Standard charge"
       },
       {
@@ -86456,7 +85983,7 @@
     "instructors": [
       "Marcus Aurelio"
     ],
-    "priceText": "$125.00",
+    "priceText": "$62.50",
     "free": false,
     "ageMin": 18,
     "ageMax": 0,
@@ -86468,7 +85995,7 @@
     "lastDate": "2027-01-30",
     "prices": [
       {
-        "price": "$125.00",
+        "price": "$62.50",
         "description": "Standard charge"
       },
       {
@@ -86500,6 +86027,40 @@
     "spaces": 19,
     "firstDate": "2027-01-20",
     "lastDate": "2027-01-20"
+  },
+  {
+    "id": 642929,
+    "title": "Muay Thai Kickboxing",
+    "calendarId": 56,
+    "centerId": 35,
+    "facilityIds": [
+      309
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/muay-thai-kickboxing/642929",
+    "description": "Space Permitting – Drop-in $16<br />Join Edwin Delacruz for some Muay Thai style kickboxing! This class will focus on body strengthening exercises followed by throwing punches and kicks to the air. Proper footwork, punching and kicking techniques will be taught. Will advance to hitting focus pads from hitting the air. There will be no sparring in this class, just be prepared for a good and fun workout. No prior experience necessary. <i><br /></i><br />Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor.<p><b>Activity Drop-in Policy</b></p><p>Drop-ins are accepted in programs where stated “Space Permitting - Drop-in fees”… Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on 1st come 1st served. <b>IMPORTANT</b>: If maximum program capacity has already been met with registered patrons no drop-ins will be permitted, regardless of no-show patrons.</p>",
+    "instructors": [
+      "Edwin Dela Cruz"
+    ],
+    "priceText": "$75.00",
+    "free": false,
+    "ageMin": 16,
+    "ageMax": 0,
+    "ageText": "16 yrs +",
+    "openings": "19 openings remaining",
+    "availability": "open",
+    "spaces": 19,
+    "firstDate": "2027-01-27",
+    "lastDate": "2027-02-24",
+    "prices": [
+      {
+        "price": "$75.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
   },
   {
     "id": 642931,
@@ -86636,11 +86197,11 @@
       309
     ],
     "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/ki-aikido/642937",
-    "description": "<p>Space Permitting - Drop-in $8</p><p>No class xxxx<br /></p><p>A non-competitive practice that develops calmness, stability and confidence to reduce the stresses of everyday life and promotes health &amp; positive well-being. We develop mind-body coordination and connect &amp; flow lightly with partners in dynamic movements. Suitable for all levels of fitness. <strong>Try one free session anytime. LGBTQ2S+friendly</strong>. </p><p>Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor. </p><p><i><br /></i></p><p><b>Activity Drop-in Policy</b></p><p>Drop-ins are accepted in programs where stated “Space Permitting - Drop-in fees”… Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on 1st come 1st served. <b>IMPORTANT</b>: If maximum program capacity has already been met with registered patrons no drop-ins will be permitted, regardless of no-show patrons.</p>",
+    "description": "<p>Space Permitting - Drop-in $8</p><p>No class Jan 30 &amp; Mar 6<br /></p><p>A non-competitive practice that develops calmness, stability and confidence to reduce the stresses of everyday life and promotes health &amp; positive well-being. We develop mind-body coordination and connect &amp; flow lightly with partners in dynamic movements. Suitable for all levels of fitness. <strong>Try one free session anytime. LGBTQ2S+friendly</strong>. </p><p>Please note that Participant Waiver forms must be filled out for participants before the program starts. Forms are available from the instructor. </p><p><i><br /></i></p><p><b>Activity Drop-in Policy</b></p><p>Drop-ins are accepted in programs where stated “Space Permitting - Drop-in fees”… Drop-in patrons can purchase their spot 15 minutes prior to program start time in person ONLY, based on 1st come 1st served. <b>IMPORTANT</b>: If maximum program capacity has already been met with registered patrons no drop-ins will be permitted, regardless of no-show patrons.</p>",
     "instructors": [
       "Emily Aspinwall"
     ],
-    "priceText": "$77.00",
+    "priceText": "$63.00",
     "free": false,
     "ageMin": 14,
     "ageMax": 0,
@@ -86652,7 +86213,7 @@
     "lastDate": "2027-03-27",
     "prices": [
       {
-        "price": "$77.00",
+        "price": "$63.00",
         "description": "Standard charge"
       },
       {
@@ -86713,9 +86274,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "25 openings remaining",
+    "openings": "24 openings remaining",
     "availability": "open",
-    "spaces": 25,
+    "spaces": 24,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-22",
     "prices": [
@@ -86747,9 +86308,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 17,
     "firstDate": "2027-01-03",
     "lastDate": "2027-03-21",
     "prices": [
@@ -86829,9 +86390,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "21 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 21,
+    "spaces": 20,
     "firstDate": "2027-01-07",
     "lastDate": "2027-01-07"
   },
@@ -87055,9 +86616,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "18 openings remaining",
+    "openings": "16 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 16,
     "firstDate": "2027-01-13",
     "lastDate": "2027-03-31",
     "prices": [
@@ -87089,9 +86650,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 10,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-20",
     "prices": [
@@ -87157,9 +86718,9 @@
     "ageMin": 6,
     "ageMax": 18,
     "ageText": "Age at least 6 yrs but less than 18y 11m 3w",
-    "openings": "30 openings remaining",
+    "openings": "29 openings remaining",
     "availability": "open",
-    "spaces": 30,
+    "spaces": 29,
     "firstDate": "2027-01-20",
     "lastDate": "2027-03-17",
     "prices": [
@@ -87463,9 +87024,9 @@
     "ageMin": 6,
     "ageMax": 15,
     "ageText": "Age at least 6 yrs but less than 15y 11m 3w",
-    "openings": "12 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 10,
     "firstDate": "2027-01-17",
     "lastDate": "2027-03-21",
     "prices": [
@@ -87497,9 +87058,9 @@
     "ageMin": 6,
     "ageMax": 15,
     "ageText": "Age at least 6 yrs but less than 15y 11m 3w",
-    "openings": "14 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 5,
     "firstDate": "2027-01-17",
     "lastDate": "2027-03-21",
     "prices": [
@@ -87531,9 +87092,9 @@
     "ageMin": 6,
     "ageMax": 15,
     "ageText": "Age at least 6 yrs but less than 15y 11m 3w",
-    "openings": "16 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 12,
     "firstDate": "2027-01-17",
     "lastDate": "2027-03-21",
     "prices": [
@@ -87565,9 +87126,9 @@
     "ageMin": 6,
     "ageMax": 18,
     "ageText": "Age at least 6 yrs but less than 18y 11m 3w",
-    "openings": "5 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 1,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-21",
     "prices": [
@@ -87599,9 +87160,9 @@
     "ageMin": 6,
     "ageMax": 15,
     "ageText": "Age at least 6 yrs but less than 15y 11m 3w",
-    "openings": "11 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 9,
     "firstDate": "2027-01-19",
     "lastDate": "2027-03-23",
     "prices": [
@@ -87633,9 +87194,9 @@
     "ageMin": 13,
     "ageMax": 20,
     "ageText": "Age at least 13 yrs but less than 20y 11m 4w",
-    "openings": "15 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 10,
     "firstDate": "2027-01-21",
     "lastDate": "2027-03-25",
     "prices": [
@@ -87841,9 +87402,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "1 opening remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 1,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-25",
     "prices": [
@@ -87875,9 +87436,9 @@
     "ageMin": 6,
     "ageMax": 18,
     "ageText": "Age at least 6 yrs but less than 18y 11m 3w",
-    "openings": "35 openings remaining",
+    "openings": "34 openings remaining",
     "availability": "open",
-    "spaces": 35,
+    "spaces": 34,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-10",
     "prices": [
@@ -87909,9 +87470,9 @@
     "ageMin": 6,
     "ageMax": 18,
     "ageText": "Age at least 6 yrs but less than 18y 11m 3w",
-    "openings": "19 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 18,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-10",
     "prices": [
@@ -88426,7 +87987,7 @@
     "instructors": [
       "Marcus Aurelio"
     ],
-    "priceText": "$100.00",
+    "priceText": "$50.00",
     "free": false,
     "ageMin": 8,
     "ageMax": 17,
@@ -88438,7 +87999,7 @@
     "lastDate": "2027-01-30",
     "prices": [
       {
-        "price": "$100.00",
+        "price": "$50.00",
         "description": "Standard charge"
       },
       {
@@ -88895,9 +88456,9 @@
     "ageMin": 12,
     "ageMax": 18,
     "ageText": "Age at least 12 yrs but less than 18y 11m 4w",
-    "openings": "16 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 20,
     "firstDate": "2027-01-09",
     "lastDate": "2027-01-09"
   },
@@ -88943,9 +88504,9 @@
     "ageMin": 12,
     "ageMax": 18,
     "ageText": "Age at least 12 yrs but less than 18y 11m 4w",
-    "openings": "23 openings remaining",
+    "openings": "24 openings remaining",
     "availability": "open",
-    "spaces": 23,
+    "spaces": 24,
     "firstDate": "2027-01-08",
     "lastDate": "2027-01-08"
   },
@@ -89111,9 +88672,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "23 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 23,
+    "spaces": 21,
     "firstDate": "2027-01-14",
     "lastDate": "2027-03-11"
   },
@@ -89309,9 +88870,9 @@
     "ageMin": 1,
     "ageMax": 3,
     "ageText": "Age at least 1y 6m but less than 3y 11m 4w",
-    "openings": "12 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 9,
     "firstDate": "2027-01-18",
     "lastDate": "2027-03-08",
     "prices": [
@@ -89503,9 +89064,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "4 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 3,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-08",
     "prices": [
@@ -89605,9 +89166,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "6 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 5,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-15",
     "prices": [
@@ -90245,9 +89806,9 @@
     "ageMin": 45,
     "ageMax": 0,
     "ageText": "45 yrs +",
-    "openings": "25 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 25,
+    "spaces": 23,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-19",
     "prices": [
@@ -90381,9 +89942,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 17,
     "firstDate": "2027-01-10",
     "lastDate": "2027-02-21",
     "prices": [
@@ -91519,9 +91080,9 @@
     "ageMin": 5,
     "ageMax": 10,
     "ageText": "Age at least 5 yrs but less than 10y 11m 3w",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-08",
     "prices": [
@@ -91795,9 +91356,9 @@
     "ageMin": 5,
     "ageMax": 12,
     "ageText": "Age at least 5 yrs but less than 12y 11m 3w",
-    "openings": "7 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 6,
     "firstDate": "2027-01-23",
     "lastDate": "2027-03-27",
     "prices": [
@@ -91863,9 +91424,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m 3w",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-10",
     "prices": [
@@ -91897,9 +91458,9 @@
     "ageMin": 7,
     "ageMax": 10,
     "ageText": "Age at least 7 yrs but less than 10y 11m 3w",
-    "openings": "10 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 8,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-10",
     "prices": [
@@ -91999,9 +91560,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "6 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 5,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-11",
     "prices": [
@@ -92533,9 +92094,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "26 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 26,
+    "spaces": 23,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-22",
     "prices": [
@@ -92571,7 +92132,7 @@
     "availability": "open",
     "spaces": 36,
     "firstDate": "2027-01-06",
-    "lastDate": "2027-03-10"
+    "lastDate": "2027-03-24"
   },
   {
     "id": 643726,
@@ -92591,9 +92152,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-25",
     "prices": [
@@ -92960,9 +92521,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "25 openings remaining",
+    "openings": "22 openings remaining",
     "availability": "open",
-    "spaces": 25,
+    "spaces": 22,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-19"
   },
@@ -93378,9 +92939,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 19,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-16",
     "prices": [
@@ -93412,9 +92973,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 13,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-18",
     "prices": [
@@ -94408,9 +93969,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 13,
     "firstDate": "2027-01-04",
     "lastDate": "2027-01-25",
     "prices": [
@@ -94646,9 +94207,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 18,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-22",
     "prices": [
@@ -94714,9 +94275,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "16 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 16,
     "firstDate": "2027-01-13",
     "lastDate": "2027-02-17",
     "prices": [
@@ -94816,9 +94377,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-10",
     "prices": [
@@ -95259,9 +94820,9 @@
     "ageMin": 5,
     "ageMax": 0,
     "ageText": "5 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-29",
     "prices": [
@@ -95733,9 +95294,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "13 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 12,
     "firstDate": "2027-01-08",
     "lastDate": "2027-02-05",
     "prices": [
@@ -96481,9 +96042,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2027-01-13",
     "lastDate": "2027-03-10",
     "prices": [
@@ -97901,9 +97462,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "14 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 12,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-22"
   },
@@ -99149,9 +98710,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m",
-    "openings": "6 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 5,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-13",
     "prices": [
@@ -99642,6 +99203,64 @@
     "lastDate": "2026-12-28"
   },
   {
+    "id": 644786,
+    "title": "Creative Ballet",
+    "calendarId": 20,
+    "centerId": 32,
+    "facilityIds": [
+      689
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/creative-ballet/644786",
+    "description": "<p> Young ballerinas explore the fun and beauty of ballet while learning the basic techniques. They will love playing with their creative expression in this fun class. Children must be able to participate without a parent in the room. There will be a performance on the last day of class for friends and family. Please wear fitted, stretchy clothing and ballet slippers. No drop-ins. www.KirbySnellDance.com </p>",
+    "instructors": [
+      "Endorphin Rush Dance"
+    ],
+    "priceText": "$112.00",
+    "free": false,
+    "ageMin": 4,
+    "ageMax": 6,
+    "ageText": "Age at least 4 yrs but less than 6y 11m",
+    "openings": "8 openings remaining",
+    "availability": "open",
+    "spaces": 8,
+    "firstDate": "2027-01-21",
+    "lastDate": "2027-03-11",
+    "prices": [
+      {
+        "price": "$112.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access Non Taxable - CCA: for Customer"
+      }
+    ]
+  },
+  {
+    "id": 644790,
+    "title": "Adult Afro-Fusion - $5 Trial",
+    "calendarId": 20,
+    "centerId": 32,
+    "facilityIds": [
+      689
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/adult-afro-fusion---5-trial/644790",
+    "description": "<p>Sweat, smile, and move like nobody's watching. Afro-Fusion blends Afro beats, dancehall, and contemporary grooves into high-energy choreography you'll actually learn. Open level means beginners and experienced dancers thrive side by side. Build confidence, rhythm, and stamina in a supportive, nopressure space. Leave every class feeling stronger, freer, and alive. More info: www.KirbySnellDance.com</p>",
+    "instructors": [
+      "Endorphin Rush Dance"
+    ],
+    "priceText": "$4.76",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "20 openings remaining",
+    "availability": "open",
+    "spaces": 20,
+    "firstDate": "2027-01-14",
+    "lastDate": "2027-01-14"
+  },
+  {
     "id": 644792,
     "title": "Adult Afro-Fusion",
     "calendarId": 20,
@@ -99778,6 +99397,44 @@
     ]
   },
   {
+    "id": 644828,
+    "title": "Gravity - Don't Let It Get You Down",
+    "calendarId": 56,
+    "centerId": 40,
+    "facilityIds": [
+      454
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/gravity---don-t-let-it-get-you-down/644828",
+    "description": "Join us for this highly successful educational talk, \"Gravity - don't let it get you down\", aimed at older adults. It is the perfect opportunity to learn from Melanie Galloway of Growingstrong, who will educate you on all aspects of lowering your risk of falling. <br />Melanie is a certified medical exercise specialist with over 30 years of experience in fitness, health and wellness for older adults, including facilitating the Osteofit and Agility Program from BC Women's Hospital.",
+    "instructors": [
+      "Melanie Galloway"
+    ],
+    "priceText": "from $4.25",
+    "free": false,
+    "ageMin": 50,
+    "ageMax": 0,
+    "ageText": "50 yrs +",
+    "openings": "20 openings remaining",
+    "availability": "open",
+    "spaces": 20,
+    "firstDate": "2027-01-27",
+    "lastDate": "2027-01-27",
+    "prices": [
+      {
+        "price": "$5.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "$4.25",
+        "description": "Senior, 65 and over"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access Discount: for Customer"
+      }
+    ]
+  },
+  {
     "id": 644833,
     "title": "Yoga Mommies & Babies",
     "calendarId": 6,
@@ -99863,9 +99520,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "18 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 17,
     "firstDate": "2027-01-12",
     "lastDate": "2027-01-12"
   },
@@ -100115,9 +99772,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "22 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 22,
     "firstDate": "2027-01-15",
     "lastDate": "2027-02-12",
     "prices": [
@@ -102117,9 +101774,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "6 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 4,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-24",
     "prices": [
@@ -102151,9 +101808,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "17 openings remaining",
+    "openings": "16 openings remaining",
     "availability": "open",
-    "spaces": 17,
+    "spaces": 16,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-24",
     "prices": [
@@ -102185,9 +101842,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-23"
   },
@@ -102751,9 +102408,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-19",
     "lastDate": "2027-03-23",
     "prices": [
@@ -103057,9 +102714,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "17 openings remaining",
+    "openings": "16 openings remaining",
     "availability": "open",
-    "spaces": 17,
+    "spaces": 16,
     "firstDate": "2027-01-05",
     "lastDate": "2027-02-02",
     "prices": [
@@ -103411,9 +103068,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "3 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 2,
     "firstDate": "2027-01-15",
     "lastDate": "2027-03-05",
     "prices": [
@@ -103619,9 +103276,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-08",
     "lastDate": "2027-01-08"
   },
@@ -103889,9 +103546,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 18,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-22",
     "prices": [
@@ -103923,9 +103580,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-23",
     "prices": [
@@ -103991,9 +103648,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 18,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-21",
     "prices": [
@@ -104388,9 +104045,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "23 openings remaining",
+    "openings": "22 openings remaining",
     "availability": "open",
-    "spaces": 23,
+    "spaces": 22,
     "firstDate": "2027-01-14",
     "lastDate": "2027-03-18",
     "prices": [
@@ -104490,9 +104147,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "18 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 17,
     "firstDate": "2027-01-19",
     "lastDate": "2027-03-23",
     "prices": [
@@ -104588,7 +104245,7 @@
     "instructors": [
       "Chloe Greenberg"
     ],
-    "priceText": "$370.00",
+    "priceText": "$333.00",
     "free": false,
     "ageMin": 19,
     "ageMax": 0,
@@ -104600,7 +104257,7 @@
     "lastDate": "2027-03-17",
     "prices": [
       {
-        "price": "$370.00",
+        "price": "$333.00",
         "description": "Standard charge"
       },
       {
@@ -104627,9 +104284,9 @@
     "ageMin": 12,
     "ageMax": 18,
     "ageText": "Age at least 12 yrs but less than 18y 11m 4w",
-    "openings": "16 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 20,
     "firstDate": "2027-01-16",
     "lastDate": "2027-01-16"
   },
@@ -104651,9 +104308,9 @@
     "ageMin": 12,
     "ageMax": 18,
     "ageText": "Age at least 12 yrs but less than 18y 11m 4w",
-    "openings": "16 openings remaining",
+    "openings": "20 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 20,
     "firstDate": "2027-01-23",
     "lastDate": "2027-01-23"
   },
@@ -104675,9 +104332,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "18 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 17,
     "firstDate": "2027-01-18",
     "lastDate": "2027-03-22",
     "prices": [
@@ -104743,9 +104400,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "40 openings remaining",
+    "openings": "39 openings remaining",
     "availability": "open",
-    "spaces": 40,
+    "spaces": 39,
     "firstDate": "2027-01-15",
     "lastDate": "2027-03-19",
     "prices": [
@@ -104967,9 +104624,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-11",
     "prices": [
@@ -105710,7 +105367,7 @@
       33
     ],
     "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/mahjong/646187",
-    "description": "<p> Dive into the captivating world of Mahjong, a strategic tile game that brings everyone together! With every tile played, a new adventure unfolds. Whether you're an experienced player or a newcomer, join us for a fun time filled with laughter and thrills. Mahjong is also a delight to learn Hong Kong style. Some experience preferred. No Drop-ins.</p><p>No session Jul 11, Jul 25, Aug 8, Aug 22.</p><p>Non instructional program </p>",
+    "description": "<p> Dive into the captivating world of Mahjong, a strategic tile game that brings everyone together! With every tile played, a new adventure unfolds. Whether you're an experienced player or a newcomer, join us for a fun time filled with laughter and thrills. Mahjong is also a delight to learn Hong Kong style. Some experience preferred. No Drop-ins.</p><p>Non instructional program </p>",
     "instructors": [
       "Non Instructional"
     ],
@@ -106505,9 +106162,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "26 openings remaining",
+    "openings": "25 openings remaining",
     "availability": "open",
-    "spaces": 26,
+    "spaces": 25,
     "firstDate": "2027-01-13",
     "lastDate": "2027-02-10",
     "prices": [
@@ -106539,9 +106196,9 @@
     "ageMin": 2,
     "ageMax": 3,
     "ageText": "Age at least 2 yrs but less than 3y 11m 4w",
-    "openings": "6 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 5,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-04",
     "prices": [
@@ -106953,9 +106610,9 @@
     "ageMin": 9,
     "ageMax": 15,
     "ageText": "Age at least 9 yrs but less than 15y 11m 4w",
-    "openings": "4 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 3,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-07",
     "prices": [
@@ -107599,9 +107256,9 @@
     "ageMin": 1,
     "ageMax": 3,
     "ageText": "Age at least 1y 6m but less than 3y 11m 3w",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2027-01-08",
     "lastDate": "2027-02-12",
     "prices": [
@@ -107835,9 +107492,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-20"
   },
@@ -107859,9 +107516,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-20"
   },
@@ -107883,9 +107540,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-20"
   },
@@ -107955,9 +107612,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-20"
   },
@@ -108267,9 +107924,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-21"
   },
@@ -109280,9 +108937,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "55 openings remaining",
+    "openings": "53 openings remaining",
     "availability": "open",
-    "spaces": 55,
+    "spaces": 53,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-25",
     "prices": [
@@ -109310,9 +108967,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "63 openings remaining",
+    "openings": "61 openings remaining",
     "availability": "open",
-    "spaces": 63,
+    "spaces": 61,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-26",
     "prices": [
@@ -109340,9 +108997,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2027-01-05",
     "lastDate": "2027-02-09",
     "prices": [
@@ -109374,9 +109031,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "12 openings remaining",
+    "openings": "11 openings remaining",
     "availability": "open",
-    "spaces": 12,
+    "spaces": 11,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-11",
     "prices": [
@@ -109442,9 +109099,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 23,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-04",
     "prices": [
@@ -109476,9 +109133,9 @@
     "ageMin": 40,
     "ageMax": 0,
     "ageText": "40 yrs +",
-    "openings": "23 openings remaining",
+    "openings": "22 openings remaining",
     "availability": "open",
-    "spaces": 23,
+    "spaces": 22,
     "firstDate": "2027-01-08",
     "lastDate": "2027-01-29",
     "prices": [
@@ -109628,9 +109285,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 23,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-04",
     "prices": [
@@ -109768,9 +109425,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "4 openings remaining",
+    "openings": "3 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 3,
     "firstDate": "2027-01-04",
     "lastDate": "2027-03-22"
   },
@@ -109816,9 +109473,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "7 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 6,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-19"
   },
@@ -109840,9 +109497,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 23,
     "firstDate": "2027-01-07",
     "lastDate": "2027-01-28",
     "prices": [
@@ -110833,9 +110490,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 7,
     "firstDate": "2027-01-21",
     "lastDate": "2027-01-21"
   },
@@ -111389,8 +111046,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-04",
     "lastDate": "2027-01-04"
   },
@@ -111410,8 +111068,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-04",
     "lastDate": "2027-01-04"
   },
@@ -111431,8 +111090,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-11",
     "lastDate": "2027-01-11"
   },
@@ -111452,8 +111112,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-11",
     "lastDate": "2027-01-11"
   },
@@ -111473,8 +111134,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-18",
     "lastDate": "2027-01-18"
   },
@@ -111494,8 +111156,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-18",
     "lastDate": "2027-01-18"
   },
@@ -111515,8 +111178,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-25",
     "lastDate": "2027-01-25"
   },
@@ -111536,8 +111200,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-07",
     "lastDate": "2027-01-07"
   },
@@ -111557,8 +111222,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-07",
     "lastDate": "2027-01-07"
   },
@@ -111578,8 +111244,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-08",
     "lastDate": "2027-01-08"
   },
@@ -111600,8 +111267,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "4 openings remaining",
+    "availability": "open",
+    "spaces": 4,
     "firstDate": "2027-01-08",
     "lastDate": "2027-01-08"
   },
@@ -111622,8 +111290,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "4 openings remaining",
+    "availability": "open",
+    "spaces": 4,
     "firstDate": "2027-01-08",
     "lastDate": "2027-01-08"
   },
@@ -111644,8 +111313,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "4 openings remaining",
+    "availability": "open",
+    "spaces": 4,
     "firstDate": "2027-01-08",
     "lastDate": "2027-01-08"
   },
@@ -111665,8 +111335,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-14",
     "lastDate": "2027-01-14"
   },
@@ -111686,8 +111357,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-14",
     "lastDate": "2027-01-14"
   },
@@ -111707,8 +111379,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-15",
     "lastDate": "2027-01-15"
   },
@@ -111728,8 +111401,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-15",
     "lastDate": "2027-01-15"
   },
@@ -111749,8 +111423,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-15",
     "lastDate": "2027-01-15"
   },
@@ -111771,8 +111446,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "4 openings remaining",
+    "availability": "open",
+    "spaces": 4,
     "firstDate": "2027-01-15",
     "lastDate": "2027-01-15"
   },
@@ -111792,8 +111468,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-21",
     "lastDate": "2027-01-21"
   },
@@ -111813,8 +111490,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-21",
     "lastDate": "2027-01-21"
   },
@@ -111834,8 +111512,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-22",
     "lastDate": "2027-01-22"
   },
@@ -111855,8 +111534,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-22",
     "lastDate": "2027-01-22"
   },
@@ -111876,8 +111556,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-22",
     "lastDate": "2027-01-22"
   },
@@ -111898,8 +111579,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "4 openings remaining",
+    "availability": "open",
+    "spaces": 4,
     "firstDate": "2027-01-22",
     "lastDate": "2027-01-22"
   },
@@ -111919,8 +111601,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-28",
     "lastDate": "2027-01-28"
   },
@@ -111940,8 +111623,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-28",
     "lastDate": "2027-01-28"
   },
@@ -111961,8 +111645,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-29",
     "lastDate": "2027-01-29"
   },
@@ -111982,8 +111667,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-29",
     "lastDate": "2027-01-29"
   },
@@ -112003,8 +111689,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-29",
     "lastDate": "2027-01-29"
   },
@@ -112025,8 +111712,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "4 openings remaining",
+    "availability": "open",
+    "spaces": 4,
     "firstDate": "2027-01-29",
     "lastDate": "2027-01-29"
   },
@@ -112048,9 +111736,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-19",
     "lastDate": "2027-03-09",
     "prices": [
@@ -112082,9 +111770,9 @@
     "ageMin": 50,
     "ageMax": 0,
     "ageText": "50 yrs +",
-    "openings": "13 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 10,
     "firstDate": "2027-01-05",
     "lastDate": "2027-02-16",
     "prices": [
@@ -112116,9 +111804,9 @@
     "ageMin": 50,
     "ageMax": 0,
     "ageText": "50 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 6,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-18",
     "prices": [
@@ -112320,9 +112008,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-23",
     "prices": [
@@ -112626,9 +112314,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-11",
     "prices": [
@@ -112728,9 +112416,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-12",
     "prices": [
@@ -112762,9 +112450,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 19,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-12",
     "prices": [
@@ -112887,8 +112575,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "Closed",
-    "availability": "closed",
+    "openings": "2 openings remaining",
+    "availability": "open",
+    "spaces": 2,
     "firstDate": "2027-01-25",
     "lastDate": "2027-01-25"
   },
@@ -113542,9 +113231,8 @@
     "ageMin": 5,
     "ageMax": 0,
     "ageText": "5 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-15",
     "prices": [
@@ -113572,9 +113260,8 @@
     "ageMin": 5,
     "ageMax": 0,
     "ageText": "5 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-15",
     "prices": [
@@ -113602,9 +113289,8 @@
     "ageMin": 5,
     "ageMax": 0,
     "ageText": "5 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-15",
     "prices": [
@@ -113632,9 +113318,8 @@
     "ageMin": 5,
     "ageMax": 0,
     "ageText": "5 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-15",
     "prices": [
@@ -113662,9 +113347,8 @@
     "ageMin": 5,
     "ageMax": 0,
     "ageText": "5 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-15",
     "prices": [
@@ -113692,9 +113376,8 @@
     "ageMin": 5,
     "ageMax": 0,
     "ageText": "5 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-15",
     "prices": [
@@ -113722,9 +113405,8 @@
     "ageMin": 5,
     "ageMax": 0,
     "ageText": "5 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Closed",
+    "availability": "closed",
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-15",
     "prices": [
@@ -114166,9 +113848,9 @@
     "ageMin": 4,
     "ageMax": 6,
     "ageText": "Age at least 4 yrs but less than 6y 11m",
-    "openings": "6 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 5,
     "firstDate": "2027-01-17",
     "lastDate": "2027-03-14"
   },
@@ -114604,9 +114286,9 @@
     "ageMin": 2,
     "ageMax": 3,
     "ageText": "Age at least 2 yrs but less than 3y 11m",
-    "openings": "7 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 6,
     "firstDate": "2027-01-12",
     "lastDate": "2027-03-09"
   },
@@ -114725,9 +114407,9 @@
     "ageMin": 12,
     "ageMax": 17,
     "ageText": "Age at least 12 yrs but less than 17y 11m",
-    "openings": "20 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 17,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-09"
   },
@@ -114899,9 +114581,9 @@
     "ageMin": 11,
     "ageMax": 14,
     "ageText": "Age at least 11 yrs but less than 14y 11m 4w",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-12",
     "prices": [
@@ -115124,9 +114806,9 @@
     "ageMin": 10,
     "ageMax": 13,
     "ageText": "Age at least 10 yrs but less than 13y 11m",
-    "openings": "8 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 9,
     "firstDate": "2027-01-17",
     "lastDate": "2027-03-21"
   },
@@ -115196,9 +114878,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2027-01-09",
     "lastDate": "2027-02-27"
   },
@@ -115568,9 +115250,9 @@
     "ageMin": 13,
     "ageMax": 18,
     "ageText": "Age at least 13 yrs but less than 18y 11m 4w",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-23"
   },
@@ -115616,9 +115298,9 @@
     "ageMin": 8,
     "ageMax": 14,
     "ageText": "Age at least 8 yrs but less than 14y 11m",
-    "openings": "4 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 4,
+    "spaces": 6,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-25"
   },
@@ -115937,9 +115619,9 @@
     "ageMin": 8,
     "ageMax": 13,
     "ageText": "Age at least 8 yrs but less than 13y 11m 4w",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-08",
     "prices": [
@@ -119173,9 +118855,9 @@
     "ageMin": 7,
     "ageMax": 13,
     "ageText": "Age at least 7 yrs but less than 13 yrs",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-10",
     "lastDate": "2027-02-07",
     "prices": [
@@ -119273,9 +118955,9 @@
     "ageMin": 8,
     "ageMax": 17,
     "ageText": "Age at least 8 yrs but less than 17 yrs",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2027-01-06",
     "lastDate": "2027-02-03",
     "prices": [
@@ -119479,9 +119161,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 19,
     "firstDate": "2027-01-06",
     "lastDate": "2027-02-03",
     "prices": [
@@ -119649,9 +119331,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "57 openings remaining",
+    "openings": "56 openings remaining",
     "availability": "open",
-    "spaces": 57,
+    "spaces": 56,
     "firstDate": "2027-01-05",
     "lastDate": "2027-01-05"
   },
@@ -119673,9 +119355,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "21 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 21,
+    "spaces": 19,
     "firstDate": "2027-01-08",
     "lastDate": "2027-01-08"
   },
@@ -119697,9 +119379,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "43 openings remaining",
+    "openings": "42 openings remaining",
     "availability": "open",
-    "spaces": 43,
+    "spaces": 42,
     "firstDate": "2027-01-12",
     "lastDate": "2027-02-09",
     "prices": [
@@ -119799,9 +119481,9 @@
     "ageMin": 18,
     "ageMax": 0,
     "ageText": "18 yrs +",
-    "openings": "22 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 17,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-11",
     "prices": [
@@ -120560,9 +120242,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-15",
     "lastDate": "2027-02-19",
     "prices": [
@@ -120692,9 +120374,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2027-01-19",
     "lastDate": "2027-03-02",
     "prices": [
@@ -121032,9 +120714,9 @@
     "ageMin": 65,
     "ageMax": 0,
     "ageText": "65 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-21",
     "lastDate": "2027-01-21",
     "prices": [
@@ -121293,9 +120975,9 @@
     "ageMin": 1,
     "ageMax": 4,
     "ageText": "Age at least 1 yr but less than 4y 11m",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-12",
     "lastDate": "2027-03-09",
     "prices": [
@@ -121327,9 +121009,9 @@
     "ageMin": 1,
     "ageMax": 4,
     "ageText": "Age at least 1 yr but less than 4y 11m",
-    "openings": "7 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 5,
     "firstDate": "2027-01-12",
     "lastDate": "2027-03-09",
     "prices": [
@@ -121395,9 +121077,9 @@
     "ageMin": 0,
     "ageMax": 1,
     "ageText": "Age less than 1y 6m",
-    "openings": "3 openings remaining",
-    "availability": "open",
-    "spaces": 3,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-12",
     "lastDate": "2027-03-09",
     "prices": [
@@ -121429,9 +121111,9 @@
     "ageMin": 1,
     "ageMax": 4,
     "ageText": "Age at least 1 yr but less than 4y 11m",
-    "openings": "4 openings remaining",
-    "availability": "open",
-    "spaces": 4,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-13",
     "prices": [
@@ -121667,9 +121349,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 9,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-10",
     "prices": [
@@ -121701,9 +121383,9 @@
     "ageMin": 3,
     "ageMax": 6,
     "ageText": "Age at least 3 yrs but less than 6y 11m 4w",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "6 openings remaining",
+    "availability": "open",
+    "spaces": 6,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-14",
     "prices": [
@@ -122516,9 +122198,9 @@
     "ageMin": 40,
     "ageMax": 0,
     "ageText": "40 yrs +",
-    "openings": "18 openings remaining",
+    "openings": "17 openings remaining",
     "availability": "open",
-    "spaces": 18,
+    "spaces": 17,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-09"
   },
@@ -122666,9 +122348,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-11",
     "lastDate": "2027-03-22",
     "prices": [
@@ -122847,9 +122529,9 @@
     "ageMin": 0,
     "ageMax": 0,
     "ageText": "All ages",
-    "openings": "22 openings remaining",
+    "openings": "21 openings remaining",
     "availability": "open",
-    "spaces": 22,
+    "spaces": 21,
     "firstDate": "2027-01-08",
     "lastDate": "2027-01-08",
     "prices": [
@@ -122952,9 +122634,9 @@
     "ageMin": 0,
     "ageMax": 0,
     "ageText": "All ages",
-    "openings": "24 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 23,
     "firstDate": "2027-01-29",
     "lastDate": "2027-01-29",
     "prices": [
@@ -124551,9 +124233,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "24 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 23,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-09",
     "prices": [
@@ -125745,9 +125427,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "6 openings remaining",
+    "openings": "5 openings remaining",
     "availability": "open",
-    "spaces": 6,
+    "spaces": 5,
     "firstDate": "2027-01-09",
     "lastDate": "2027-01-09"
   },
@@ -125986,9 +125668,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "5 openings remaining",
+    "openings": "4 openings remaining",
     "availability": "open",
-    "spaces": 5,
+    "spaces": 4,
     "firstDate": "2027-01-23",
     "lastDate": "2027-01-23"
   },
@@ -126070,7 +125752,7 @@
       472
     ],
     "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/line-dance-with-winnie/651009",
-    "description": "<p>Come join Winnie Lui and have fun learning the latest dance steps in this energetic recreational class. No need for a partner all ability levels are welcome. Join this high spirited class and enjoy the social, fitness, and health benefits. There will only be 5 spots open for drop-ins. Drop-in $4. Drop-in spots open at 1:00pm. </p>",
+    "description": "<p>Come join Winnie Lui and have fun learning the latest dance steps in this energetic recreational class. No need for a partner all ability levels are welcome. Join this high spirited class and enjoy the social, fitness, and health benefits. There will only be 5 spots open for drop-ins. Drop-in $4 and Registration for $44. Drop-in spots open at 1:00pm. </p>",
     "instructors": [
       "Winnie Lui"
     ],
@@ -126681,9 +126363,9 @@
     "ageMin": 50,
     "ageMax": 0,
     "ageText": "50 yrs +",
-    "openings": "1 opening remaining",
-    "availability": "open",
-    "spaces": 1,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-05",
     "lastDate": "2027-03-09",
     "prices": [
@@ -128567,9 +128249,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "49 openings remaining",
+    "openings": "47 openings remaining",
     "availability": "open",
-    "spaces": 49,
+    "spaces": 47,
     "firstDate": "2027-01-24",
     "lastDate": "2027-01-24"
   },
@@ -129004,9 +128686,9 @@
     "ageMin": 7,
     "ageMax": 9,
     "ageText": "Age at least 7 yrs but less than 9y 11m 3w",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2027-01-22",
     "lastDate": "2027-02-12",
     "prices": [
@@ -129922,9 +129604,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 18,
     "firstDate": "2027-01-16",
     "lastDate": "2027-02-13",
     "prices": [
@@ -130980,9 +130662,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "13 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 10,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-04",
     "prices": [
@@ -131292,9 +130974,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "8 openings remaining",
+    "openings": "7 openings remaining",
     "availability": "open",
-    "spaces": 8,
+    "spaces": 7,
     "firstDate": "2027-01-13",
     "lastDate": "2027-03-10",
     "prices": [
@@ -132231,9 +131913,9 @@
     "ageMin": 13,
     "ageMax": 18,
     "ageText": "Age at least 13 yrs but less than 18 yrs",
-    "openings": "25 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 25,
+    "spaces": 23,
     "firstDate": "2027-01-18",
     "lastDate": "2027-03-08",
     "prices": [
@@ -132265,9 +131947,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "26 openings remaining",
+    "openings": "23 openings remaining",
     "availability": "open",
-    "spaces": 26,
+    "spaces": 23,
     "firstDate": "2026-12-07",
     "lastDate": "2026-12-07"
   },
@@ -132290,9 +131972,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "30 openings remaining",
+    "openings": "27 openings remaining",
     "availability": "open",
-    "spaces": 30,
+    "spaces": 27,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08"
   },
@@ -132315,9 +131997,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "30 openings remaining",
+    "openings": "24 openings remaining",
     "availability": "open",
-    "spaces": 30,
+    "spaces": 24,
     "firstDate": "2026-12-09",
     "lastDate": "2026-12-09"
   },
@@ -132645,9 +132327,9 @@
     "ageMin": 6,
     "ageMax": 11,
     "ageText": "Age at least 6 yrs but less than 11y 11m 4w",
-    "openings": "7 openings remaining",
+    "openings": "6 openings remaining",
     "availability": "open",
-    "spaces": 7,
+    "spaces": 6,
     "firstDate": "2027-01-13",
     "lastDate": "2027-03-03",
     "prices": [
@@ -132713,9 +132395,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "9 openings remaining",
+    "openings": "8 openings remaining",
     "availability": "open",
-    "spaces": 9,
+    "spaces": 8,
     "firstDate": "2027-01-04",
     "lastDate": "2027-02-08",
     "prices": [
@@ -133209,9 +132891,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "11 openings remaining",
+    "openings": "10 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 10,
     "firstDate": "2027-01-07",
     "lastDate": "2027-02-11",
     "prices": [
@@ -133243,9 +132925,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "3 openings remaining",
+    "openings": "2 openings remaining",
     "availability": "open",
-    "spaces": 3,
+    "spaces": 2,
     "firstDate": "2027-01-07",
     "lastDate": "2027-03-11",
     "prices": [
@@ -133311,9 +132993,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "29 openings remaining",
+    "openings": "27 openings remaining",
     "availability": "open",
-    "spaces": 29,
+    "spaces": 27,
     "firstDate": "2027-01-06",
     "lastDate": "2027-03-24",
     "prices": [
@@ -133924,9 +133606,9 @@
     "ageMin": 1,
     "ageMax": 3,
     "ageText": "Age at least 1y 6m but less than 3y 6m 3w",
-    "openings": "13 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 13,
+    "spaces": 12,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-28",
     "prices": [
@@ -133992,9 +133674,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2027-01-10",
     "lastDate": "2027-03-28",
     "prices": [
@@ -134026,9 +133708,9 @@
     "ageMin": 1,
     "ageMax": 3,
     "ageText": "Age at least 1y 6m but less than 3y 6m 3w",
-    "openings": "20 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 18,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-27",
     "prices": [
@@ -134094,9 +133776,9 @@
     "ageMin": 6,
     "ageMax": 8,
     "ageText": "Age at least 6 yrs but less than 8y 11m 3w",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-27",
     "prices": [
@@ -134128,9 +133810,9 @@
     "ageMin": 9,
     "ageMax": 12,
     "ageText": "Age at least 9 yrs but less than 12y 11m 3w",
-    "openings": "16 openings remaining",
+    "openings": "15 openings remaining",
     "availability": "open",
-    "spaces": 16,
+    "spaces": 15,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-27",
     "prices": [
@@ -134230,9 +133912,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "14 openings remaining",
+    "openings": "12 openings remaining",
     "availability": "open",
-    "spaces": 14,
+    "spaces": 12,
     "firstDate": "2027-01-09",
     "lastDate": "2027-02-20",
     "prices": [
@@ -134298,9 +133980,9 @@
     "ageMin": 6,
     "ageMax": 12,
     "ageText": "Age at least 6 yrs but less than 12y 11m 3w",
-    "openings": "24 openings remaining",
+    "openings": "22 openings remaining",
     "availability": "open",
-    "spaces": 24,
+    "spaces": 22,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-12",
     "prices": [
@@ -134434,9 +134116,9 @@
     "ageMin": 13,
     "ageMax": 18,
     "ageText": "Age at least 13 yrs but less than 18y 11m 3w",
-    "openings": "11 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 11,
+    "spaces": 9,
     "firstDate": "2027-01-08",
     "lastDate": "2027-03-12",
     "prices": [
@@ -135053,9 +134735,9 @@
     "ageMin": 55,
     "ageMax": 0,
     "ageText": "55 yrs +",
-    "openings": "20 openings remaining",
+    "openings": "19 openings remaining",
     "availability": "open",
-    "spaces": 20,
+    "spaces": 19,
     "firstDate": "2027-01-13",
     "lastDate": "2027-03-10",
     "prices": [
@@ -135223,9 +134905,9 @@
     "ageMin": 6,
     "ageMax": 9,
     "ageText": "Age at least 6 yrs but less than 9 yrs",
-    "openings": "Full",
-    "availability": "full",
-    "spaces": 0,
+    "openings": "1 opening remaining",
+    "availability": "open",
+    "spaces": 1,
     "firstDate": "2027-01-09",
     "lastDate": "2027-03-13",
     "prices": [
@@ -135851,9 +135533,9 @@
     "ageMin": 19,
     "ageMax": 0,
     "ageText": "19 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "14 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 14,
     "firstDate": "2027-01-19",
     "lastDate": "2027-03-02",
     "prices": [
@@ -137699,9 +137381,9 @@
     "ageMin": 16,
     "ageMax": 0,
     "ageText": "16 yrs +",
-    "openings": "15 openings remaining",
+    "openings": "13 openings remaining",
     "availability": "open",
-    "spaces": 15,
+    "spaces": 13,
     "firstDate": "2027-01-09",
     "lastDate": "2027-01-09",
     "prices": [
@@ -137937,6 +137619,29 @@
     "lastDate": "2026-12-22"
   },
   {
+    "id": 654445,
+    "title": "Holiday Pickleball",
+    "calendarId": 15,
+    "centerId": 41,
+    "facilityIds": [
+      607,
+      608
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/holiday-pickleball/654445",
+    "description": "Reserve your own badminton court for your family and friends. There are four courts available to play for 85 minute timeslots. Each registration is a booking for one court. Courts are on a first-come-first-serve basis.<br />No refunds allowed. Teaching during court rentals is prohibited.",
+    "instructors": [],
+    "priceText": "$22.38",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "4 openings remaining",
+    "availability": "open",
+    "spaces": 4,
+    "firstDate": "2027-01-05",
+    "lastDate": "2027-01-05"
+  },
+  {
     "id": 654528,
     "title": "Pickleball - Beginner Play - Set One",
     "calendarId": 15,
@@ -137954,9 +137659,9 @@
     "ageMin": 60,
     "ageMax": 0,
     "ageText": "60 yrs +",
-    "openings": "2 openings remaining",
-    "availability": "open",
-    "spaces": 2,
+    "openings": "Full",
+    "availability": "full",
+    "spaces": 0,
     "firstDate": "2027-01-04",
     "lastDate": "2027-02-08",
     "prices": [
@@ -137988,9 +137693,9 @@
     "ageMin": 60,
     "ageMax": 0,
     "ageText": "60 yrs +",
-    "openings": "10 openings remaining",
+    "openings": "9 openings remaining",
     "availability": "open",
-    "spaces": 10,
+    "spaces": 9,
     "firstDate": "2027-01-04",
     "lastDate": "2027-02-08",
     "prices": [
@@ -138190,9 +137895,9 @@
     "ageMin": 13,
     "ageMax": 0,
     "ageText": "13 yrs +",
-    "openings": "19 openings remaining",
+    "openings": "18 openings remaining",
     "availability": "open",
-    "spaces": 19,
+    "spaces": 18,
     "firstDate": "2026-12-08",
     "lastDate": "2026-12-08"
   },
@@ -138524,6 +138229,29 @@
     "spaces": 100,
     "firstDate": "2027-01-01",
     "lastDate": "2027-01-01"
+  },
+  {
+    "id": 654785,
+    "title": "Holiday Pickleball",
+    "calendarId": 15,
+    "centerId": 41,
+    "facilityIds": [
+      607,
+      608
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/holiday-pickleball/654785",
+    "description": "Reserve your own badminton court for your family and friends. There are four courts available to play for 85 minute timeslots. Each registration is a booking for one court. Courts are on a first-come-first-serve basis.<br />No refunds allowed. Teaching during court rentals is prohibited.",
+    "instructors": [],
+    "priceText": "$22.38",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "4 openings remaining",
+    "availability": "open",
+    "spaces": 4,
+    "firstDate": "2026-12-22",
+    "lastDate": "2026-12-22"
   },
   {
     "id": 654787,
@@ -139250,6 +138978,40 @@
     ]
   },
   {
+    "id": 654911,
+    "title": "Candlelit Yin Yoga",
+    "calendarId": 6,
+    "centerId": 49,
+    "facilityIds": [
+      718
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/candlelit-yin-yoga/654911",
+    "description": "A slow paced meditative practice, designed to deeply open the body and support connective tissue, joint, and fascia health. Guided in a candlelit setting, this class uses long-held postures and mindful breathwork in restoring the energy flow within the body and promoting flexibility, joint mobility, and relaxation. All levels of yoga are welcome. Modifications and guided use of props, breathwork, and mediation will be provided. Drop-in $20 (space permitting).",
+    "instructors": [
+      "Kendra Ruhland"
+    ],
+    "priceText": "$90.00",
+    "free": false,
+    "ageMin": 18,
+    "ageMax": 0,
+    "ageText": "18 yrs +",
+    "openings": "18 openings remaining",
+    "availability": "open",
+    "spaces": 18,
+    "firstDate": "2027-01-06",
+    "lastDate": "2027-02-03",
+    "prices": [
+      {
+        "price": "$90.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access Discount: for Customer"
+      }
+    ]
+  },
+  {
     "id": 654912,
     "title": "Public Swim",
     "calendarId": 55,
@@ -139575,6 +139337,258 @@
     "prices": [
       {
         "price": "$56.00",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - CCA: for Customer"
+      }
+    ]
+  },
+  {
+    "id": 655498,
+    "title": "Length Swim (2 lanes x 25m)",
+    "calendarId": 55,
+    "centerId": 36,
+    "facilityIds": [
+      204
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/length-swim-2-lanes-x-25m/655498",
+    "description": "<br /> Minimum 2 X 25m single lanes for continuous lengths swim for all ages. Lanes are designated for specific speeds. <br /><p><i>*Monthly Flexipass, 10-Visit passes, and Leisure Access passes are accepted for this program</i>.</p><p>For detailed admission fee and discount information please visit: <a href=\"http://vancouver.ca/parks-recreation-culture/fees-charges.aspx\">http://vancouver.ca/parks-recreation-culture/fees-charges.aspx</a></p>",
+    "instructors": [],
+    "priceText": "",
+    "free": false,
+    "ageMin": 0,
+    "ageMax": 0,
+    "ageText": "All ages",
+    "openings": "100 openings remaining",
+    "availability": "open",
+    "spaces": 100,
+    "firstDate": "2026-12-14",
+    "lastDate": "2026-12-20"
+  },
+  {
+    "id": 655499,
+    "title": "Public Swim-Leisure Pool",
+    "calendarId": 55,
+    "centerId": 36,
+    "facilityIds": [
+      3872
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/public-swim-leisure-pool/655499",
+    "description": "<p>For detailed admission fee and discount information please visit: <a href=\"http://vancouver.ca/parks-recreation-culture/fees-charges.aspx\">http://vancouver.ca/parks-recreation-culture/fees-charges.aspx</a></p><br />",
+    "instructors": [],
+    "priceText": "$7.93",
+    "free": false,
+    "ageMin": 0,
+    "ageMax": 0,
+    "ageText": "All ages",
+    "openings": "100 openings remaining",
+    "availability": "open",
+    "spaces": 100,
+    "firstDate": "2026-12-14",
+    "lastDate": "2026-12-20"
+  },
+  {
+    "id": 655500,
+    "title": "Water Slide or Diving Platform",
+    "calendarId": 55,
+    "centerId": 36,
+    "facilityIds": [
+      204
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/water-slide-or-diving-platform/655500",
+    "description": "<br />*Monthly Flexipass, 10-Visit passes, and Leisure Access passes are accepted for this program.<br />For detailed admission fee and discount information please visit: <a href=\"http://vancouver.ca/parks-recreation-culture/fees-charges.aspx\">http://vancouver.ca/parks-recreation-culture/fees-charges.aspx</a><br>",
+    "instructors": [],
+    "priceText": "$7.93",
+    "free": false,
+    "ageMin": 0,
+    "ageMax": 0,
+    "ageText": "All ages",
+    "openings": "100 openings remaining",
+    "availability": "open",
+    "spaces": 100,
+    "firstDate": "2026-12-14",
+    "lastDate": "2026-12-20"
+  },
+  {
+    "id": 655579,
+    "title": "Length Swim (2 lanes x 25m)",
+    "calendarId": 55,
+    "centerId": 36,
+    "facilityIds": [
+      204
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/length-swim-2-lanes-x-25m/655579",
+    "description": "<br /> Minimum 2 X 25m single lanes for continuous lengths swim for all ages. Lanes are designated for specific speeds. <br /><p><i>*Monthly Flexipass, 10-Visit passes, and Leisure Access passes are accepted for this program</i>.</p><p>For detailed admission fee and discount information please visit: <a href=\"http://vancouver.ca/parks-recreation-culture/fees-charges.aspx\">http://vancouver.ca/parks-recreation-culture/fees-charges.aspx</a></p>",
+    "instructors": [],
+    "priceText": "",
+    "free": false,
+    "ageMin": 0,
+    "ageMax": 0,
+    "ageText": "All ages",
+    "openings": "100 openings remaining",
+    "availability": "open",
+    "spaces": 100,
+    "firstDate": "2026-12-21",
+    "lastDate": "2026-12-27"
+  },
+  {
+    "id": 655580,
+    "title": "Public Swim-Leisure Pool",
+    "calendarId": 55,
+    "centerId": 36,
+    "facilityIds": [
+      3872
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/public-swim-leisure-pool/655580",
+    "description": "<p>For detailed admission fee and discount information please visit: <a href=\"http://vancouver.ca/parks-recreation-culture/fees-charges.aspx\">http://vancouver.ca/parks-recreation-culture/fees-charges.aspx</a></p><br />",
+    "instructors": [],
+    "priceText": "$7.93",
+    "free": false,
+    "ageMin": 0,
+    "ageMax": 0,
+    "ageText": "All ages",
+    "openings": "100 openings remaining",
+    "availability": "open",
+    "spaces": 100,
+    "firstDate": "2026-12-21",
+    "lastDate": "2026-12-27"
+  },
+  {
+    "id": 655587,
+    "title": "Water Slide or Diving Platform",
+    "calendarId": 55,
+    "centerId": 36,
+    "facilityIds": [
+      204
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/water-slide-or-diving-platform/655587",
+    "description": "<br />*Monthly Flexipass, 10-Visit passes, and Leisure Access passes are accepted for this program.<br />For detailed admission fee and discount information please visit: <a href=\"http://vancouver.ca/parks-recreation-culture/fees-charges.aspx\">http://vancouver.ca/parks-recreation-culture/fees-charges.aspx</a><br>",
+    "instructors": [],
+    "priceText": "$7.93",
+    "free": false,
+    "ageMin": 0,
+    "ageMax": 0,
+    "ageText": "All ages",
+    "openings": "100 openings remaining",
+    "availability": "open",
+    "spaces": 100,
+    "firstDate": "2026-12-21",
+    "lastDate": "2026-12-27"
+  },
+  {
+    "id": 655710,
+    "title": "Adult Tennis Lessons (Dec)",
+    "calendarId": 10,
+    "centerId": 51,
+    "facilityIds": [
+      3342
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/adult-tennis-lessons-dec/655710",
+    "description": "Now that you have the basic skills from our spring and summer programs. What's next? This program is a continuation of your progress &amp; your journey into the tennis experience. Each class explores different tactical concepts, various spins, positioning options, and match preparedness which improves your game. This program is ideal for all adults who have taken our tennis programs before. Drill sessions program with tips.",
+    "instructors": [
+      "Wilson Tan"
+    ],
+    "priceText": "$62.50",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "6 openings remaining",
+    "availability": "open",
+    "spaces": 6,
+    "firstDate": "2026-12-12",
+    "lastDate": "2026-12-19",
+    "prices": [
+      {
+        "price": "$62.50",
+        "description": "Standard charge"
+      },
+      {
+        "price": "50.00%",
+        "description": "Leisure Access - PB: for Customer"
+      },
+      {
+        "price": "25.00%",
+        "description": "PB Strathcona Recreation 75 Discount - Taxable: for Customer"
+      },
+      {
+        "price": "25.00%",
+        "description": "PB Strathcona Recreation 25 Discount - Taxable: for Customer"
+      }
+    ]
+  },
+  {
+    "id": 655725,
+    "title": "Pickleball Court Rental",
+    "calendarId": 15,
+    "centerId": 6,
+    "facilityIds": [
+      46
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/pickleball-court-rental/655725",
+    "description": "Reserve your own pickleball court for guaranteed fun for up to four players. There are 4 courts available for play per time slot. Each registration is a booking for one court.",
+    "instructors": [],
+    "priceText": "$38.10",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "3 openings remaining",
+    "availability": "open",
+    "spaces": 3,
+    "firstDate": "2026-12-14",
+    "lastDate": "2026-12-14"
+  },
+  {
+    "id": 655730,
+    "title": "Pickleball Court Rental",
+    "calendarId": 15,
+    "centerId": 6,
+    "facilityIds": [
+      46
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/pickleball-court-rental/655730",
+    "description": "Reserve your own pickleball court for guaranteed fun for up to four players. There are 4 courts available for play per time slot. Each registration is a booking for one court.",
+    "instructors": [],
+    "priceText": "$38.10",
+    "free": false,
+    "ageMin": 19,
+    "ageMax": 0,
+    "ageText": "19 yrs +",
+    "openings": "3 openings remaining",
+    "availability": "open",
+    "spaces": 3,
+    "firstDate": "2026-12-21",
+    "lastDate": "2026-12-21"
+  },
+  {
+    "id": 655839,
+    "title": "Ball Hockey - Co-ed Recreational EXTRA",
+    "calendarId": 46,
+    "centerId": 38,
+    "facilityIds": [
+      351
+    ],
+    "url": "https://ca.apm.activecommunities.com/vancouver/Activity_Search/ball-hockey---co-ed-recreational-extra/655839",
+    "description": "4 vs 4, Fun, Co-ed recreational ball hockey - no body checking - no contact - no slapshots - Protective gear recommended. Great practice for goalies! $7/drop-in, space permitting. Register early as this class will fill up!Bring a light and dark coloured shirt for team making!Please see our program guide for drop in rules. <br><b>No session Oct 3,10,17, 24, 31 &amp; Nov 28</b>",
+    "instructors": [
+      "Julina Wong"
+    ],
+    "priceText": "$6.00",
+    "free": false,
+    "ageMin": 18,
+    "ageMax": 99,
+    "ageText": "Age at least 18 yrs but less than 99 yrs",
+    "openings": "14 openings remaining",
+    "availability": "open",
+    "spaces": 14,
+    "firstDate": "2026-12-19",
+    "lastDate": "2026-12-19",
+    "prices": [
+      {
+        "price": "$6.00",
         "description": "Standard charge"
       },
       {
