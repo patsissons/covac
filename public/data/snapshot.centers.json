@@ -208,6 +208,14 @@
     "phone": "(604) 257-3080"
   },
   {
+    "id": 60,
+    "name": "RayCam Co-operative Centre",
+    "lat": 49.2813,
+    "lng": -123.0837,
+    "address": "920 Hastings Street East, Vancouver",
+    "phone": "(604) 257-6949"
+  },
+  {
     "id": 46,
     "name": "Renfrew Park Community Centre",
     "lat": 49.2511,

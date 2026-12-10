@@ -865,6 +865,11 @@
     "centerId": 40
   },
   {
+    "id": 440,
+    "name": "Multipurpose Room",
+    "centerId": 51
+  },
+  {
     "id": 127,
     "name": "Multipurpose Room 2",
     "centerId": 29
@@ -998,6 +1003,11 @@
     "id": 359,
     "name": "Preteen Centre",
     "centerId": 38
+  },
+  {
+    "id": 3776,
+    "name": "R228 - Lobby",
+    "centerId": 60
   },
   {
     "id": 205,
