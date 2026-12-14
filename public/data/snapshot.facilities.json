@@ -165,14 +165,14 @@
     "centerId": 42
   },
   {
-    "id": 311,
-    "name": "Board Room",
-    "centerId": 35
-  },
-  {
     "id": 445,
     "name": "Board Room",
     "centerId": 40
+  },
+  {
+    "id": 311,
+    "name": "Board Room",
+    "centerId": 35
   },
   {
     "id": 648,
@@ -675,11 +675,6 @@
     "centerId": 46
   },
   {
-    "id": 674,
-    "name": "Kitchen - Main Floor",
-    "centerId": 58
-  },
-  {
     "id": 677,
     "name": "Kitchen - Multipurpose Room",
     "centerId": 58
@@ -1003,6 +998,11 @@
     "id": 359,
     "name": "Preteen Centre",
     "centerId": 38
+  },
+  {
+    "id": 3772,
+    "name": "R101 - Gymnasium",
+    "centerId": 60
   },
   {
     "id": 3776,
