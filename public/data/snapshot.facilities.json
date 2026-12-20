@@ -295,14 +295,14 @@
     "centerId": 42
   },
   {
-    "id": 29,
-    "name": "Dance Studio",
-    "centerId": 7
-  },
-  {
     "id": 653,
     "name": "Dance Studio",
     "centerId": 55
+  },
+  {
+    "id": 29,
+    "name": "Dance Studio",
+    "centerId": 7
   },
   {
     "id": 446,
@@ -620,11 +620,6 @@
     "centerId": 44
   },
   {
-    "id": 449,
-    "name": "Ken's Kitchen",
-    "centerId": 40
-  },
-  {
     "id": 203,
     "name": "Kensington Pool",
     "centerId": 56
@@ -858,11 +853,6 @@
     "id": 453,
     "name": "Multipurpose Room",
     "centerId": 40
-  },
-  {
-    "id": 440,
-    "name": "Multipurpose Room",
-    "centerId": 51
   },
   {
     "id": 127,
@@ -1115,11 +1105,6 @@
     "centerId": 41
   },
   {
-    "id": 3822,
-    "name": "Seniors 154 Kitchen - Commercial",
-    "centerId": 41
-  },
-  {
     "id": 3823,
     "name": "Seniors 159 Seniors Lounge",
     "centerId": 41
@@ -1268,11 +1253,6 @@
     "id": 544,
     "name": "Youth Lounge",
     "centerId": 43
-  },
-  {
-    "id": 457,
-    "name": "Youth Lounge",
-    "centerId": 40
   },
   {
     "id": 731,
